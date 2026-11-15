@@ -1,0 +1,448 @@
+/* ==========================================
+   MMMUT - EMERALD GREEN + TEAL THEME
+========================================== */
+
+.mmmut-hero {
+    background: linear-gradient(135deg, #ecfdf5, #f0fdfa);
+    border: 1px solid #a7f3d0;
+    border-radius: 22px;
+}
+
+.mmmut-hero h1 {
+    font-size: 42px;
+    color: #064e3b;
+    margin: 20px 0 12px;
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.mmmut-hero h2 {
+    color: #0f766e;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.mmmut-hero p {
+    max-width: 720px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.mmmut-badge {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.mmmut-main-btn {
+    background: #059669 !important;
+    color: #ffffff !important;
+    border: none;
+}
+
+.mmmut-main-btn:hover {
+    background: #047857 !important;
+}
+
+.mmmut-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #059669;
+    border-radius: 9px;
+    color: #047857;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.mmmut-outline-btn:hover {
+    background: #d1fae5;
+}
+
+.mmmut-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.mmmut-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #a7f3d0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(5, 150, 105, 0.04);
+    line-height: 1.8;
+}
+
+.mmmut-content-card h3 {
+    color: #064e3b;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.mmmut-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.mmmut-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.mmmut-info-grid div {
+    background: #ecfdf5;
+    padding: 16px;
+    border: 1px solid #a7f3d0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mmmut-info-grid strong {
+    color: #047857;
+    font-size: 13px;
+}
+
+.mmmut-info-grid span {
+    color: #064e3b;
+    font-weight: 700;
+}
+
+
+/* LISTS */
+
+.mmmut-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.mmmut-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* NOTES */
+
+.mmmut-note {
+    background: #ecfdf5;
+    border-left: 4px solid #059669;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #065f46;
+    line-height: 1.7;
+}
+
+.mmmut-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+.mmmut-warning h3 {
+    color: #9a3412;
+}
+
+
+/* TABLE */
+
+.mmmut-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.mmmut-table-wrap .leet-table {
+    min-width: 450px;
+}
+
+
+/* EXAM HIGHLIGHT */
+
+.mmmut-exam-highlight {
+    background: linear-gradient(135deg, #d1fae5, #ecfdf5);
+    border: 1px solid #a7f3d0;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.mmmut-exam-highlight span {
+    color: #047857;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.mmmut-exam-highlight h3 {
+    font-size: 32px;
+    color: #064e3b;
+    margin: 10px 0;
+}
+
+.mmmut-exam-highlight p {
+    color: #475569;
+}
+
+
+/* SEAT HIGHLIGHT */
+
+.mmmut-seat-highlight {
+    text-align: center;
+    padding: 28px;
+    background: linear-gradient(135deg, #d1fae5, #ecfdf5);
+    border: 1px solid #a7f3d0;
+    border-radius: 14px;
+}
+
+.mmmut-seat-highlight span {
+    font-size: 48px;
+    font-weight: 850;
+    color: #059669;
+}
+
+.mmmut-seat-highlight h3 {
+    color: #064e3b;
+    margin: 8px 0;
+}
+
+.mmmut-seat-highlight p {
+    color: #64748b;
+}
+
+
+/* BRANCH CARDS */
+
+.mmmut-branch-card {
+    background: #ffffff;
+    border: 1px solid #a7f3d0;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.mmmut-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #059669;
+    box-shadow: 0 10px 25px rgba(5, 150, 105, 0.10);
+}
+
+.mmmut-branch-card .leet-state {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.mmmut-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #064e3b;
+}
+
+.mmmut-branch-card p {
+    color: #64748b;
+}
+
+
+/* ADMISSION STEPS */
+
+.mmmut-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #a7f3d0;
+}
+
+.mmmut-step:last-child {
+    border-bottom: none;
+}
+
+.mmmut-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #d1fae5;
+    color: #047857;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.mmmut-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #064e3b;
+}
+
+.mmmut-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* PREVIOUS PAPER CARD */
+
+.mmmut-paper-card {
+    border: 1px solid #a7f3d0;
+}
+
+.mmmut-paper-card .leet-state {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.mmmut-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.mmmut-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.mmmut-year-list span {
+    padding: 10px 16px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.mmmut-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.mmmut-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mmmut-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #a7f3d0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #064e3b;
+    transition: 0.3s ease;
+}
+
+.mmmut-links-grid a:hover {
+    border-color: #059669;
+    background: #ecfdf5;
+}
+
+.mmmut-links-grid strong {
+    color: #059669;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.mmmut-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 13px;
+}
+
+.mmmut-disclaimer h3 {
+    color: #047857;
+    margin-bottom: 10px;
+}
+
+.mmmut-disclaimer p {
+    color: #065f46;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .mmmut-hero h1 {
+        font-size: 32px;
+    }
+
+    .mmmut-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mmmut-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .mmmut-hero {
+        padding: 22px;
+    }
+
+    .mmmut-hero h1 {
+        font-size: 28px;
+    }
+
+    .mmmut-hero h2 {
+        font-size: 17px;
+    }
+
+    .mmmut-hero p {
+        font-size: 14px;
+    }
+
+    .mmmut-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mmmut-content-card {
+        padding: 18px;
+    }
+
+    .mmmut-step {
+        gap: 12px;
+    }
+
+    .mmmut-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

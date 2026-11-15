@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pyqhub</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="stylesheet" href="/css/admin.css">
+    <link rel="stylesheet" href="/css/leet.css">
+   <link rel="stylesheet" href="/css/jamia-annual.css">
+   <link rel="stylesheet" href="/css/jee.css">
+   <link rel="stylesheet" href="/css/wbjee.css">
+
+    <link rel="stylesheet" href="/css/dtu.css">
+    <link rel="stylesheet" href="/css/bihar.css">
+    <link rel="stylesheet" href="/css/ap-ecet.css">
+    <link rel="stylesheet" href="/css/assam-jlee.css">
+    <link rel="stylesheet" href="/css/ddcet.css">
+    <link rel="stylesheet" href="/css/jcece-le.css">
+    <link rel="stylesheet" href="/css/karnataka-dcet.css">
+    <link rel="stylesheet" href="/css/kerela-blet.css">
+    <link rel="stylesheet" href="/css/ojee-le.css">
+    <link rel="stylesheet" href="/css/tg-ecet.css">
+     <link rel="stylesheet" href="/wb-jelet.css">
+     <link rel="stylesheet" href="/css/puleet.css">
+     <link rel="stylesheet" href="/css/hstes.css">
+
+     <link rel="stylesheet" href="/university/tezpur.css">
+     <link rel="stylesheet" href="/university/mtu.css">
+      <link rel="stylesheet" href="/university/mizoram.css">
+        <link rel="stylesheet" href="/university/cuh.css">
+       <link rel="stylesheet" href="/university/sliet-set-iii.css">
+         <link rel="stylesheet" href="/university/smvdu.css">
+         <link rel="stylesheet" href="/university/ipu-cet.css">
+         <link rel="stylesheet" href="/cuet/aktu-uptac.css">
+         <link rel="stylesheet" href="/cuet/mmmut.css">
+           <link rel="stylesheet" href="/cuet/hnbgu.css">
+           <link rel="stylesheet" href="/cuet/lucknow-university.css">
+           <link rel="stylesheet" href="/cuet/dsmnru.css">
+
+         <link rel="stylesheet" href="/meritbased/maharashtra-dse.css">
+          <link rel="stylesheet" href="/meritbased/tnea-le.css">
+           <link rel="stylesheet" href="/meritbased/rajasthan-leep.css">
+            <link rel="stylesheet" href="/meritbased/centac.css">
+             <link rel="stylesheet" href="/meritbased/uptac.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <%- include("../include/navbar.ejs") %>
+
+    <!-- Flash Messages -->
+    <%- include("../include/flash.ejs") %>
+
+    <!-- Main Content -->
+    <main>
+        <%- body %>
+    </main>
+
+    <!-- Footer -->
+    <%- include("../include/footer.ejs") %>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+<!-- RESPONSIVE DESING -->
+
+
+    <script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    if (!menuToggle || !navLinks) {
+        console.log("Navbar elements not found!");
+        return;
+    }
+
+    // Hamburger button click
+    menuToggle.addEventListener("click", function () {
+
+        navLinks.classList.toggle("active");
+        menuToggle.classList.toggle("open");
+
+        const isOpen = navLinks.classList.contains("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+    });
+
+    // Link click hone par menu close
+    navLinks.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+            menuToggle.classList.remove("open");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

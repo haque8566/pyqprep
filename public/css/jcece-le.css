@@ -1,0 +1,154 @@
+/* JCECE LE - MAROON & GOLDEN HERO */
+
+.dtu-hero.jce-hero {
+    background: linear-gradient(135deg, #4c0519, #881337, #be123c);
+    padding: 85px 20px;
+    min-height: 470px;
+    box-sizing: border-box;
+    border-bottom: 5px solid #fbbf24;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center !important;
+}
+
+.dtu-hero.jce-hero .dtu-tag {
+    background: #fef3c7;
+    color: #881337;
+}
+
+.dtu-hero.jce-hero h1,
+.dtu-hero.jce-hero h2 {
+    color: white;
+    text-align: center;
+}
+
+.dtu-hero.jce-hero p {
+    color: #ffe4e6;
+    max-width: 750px;
+    width: 100%;
+    margin: 15px auto;
+    line-height: 1.8;
+    text-align: center !important;
+}
+
+.dtu-hero.jce-hero .dtu-hero-buttons {
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    margin: 25px auto 0;
+    flex-wrap: wrap;
+}
+
+.dtu-hero.jce-hero .dtu-hero-buttons a {
+    background: #fbbf24;
+    color: #4c0519;
+    border-radius: 30px;
+}
+
+.dtu-hero.jce-hero .dtu-hero-buttons a:hover {
+    background: white;
+    color: #881337;
+}
+
+@media(max-width: 600px) {
+    .dtu-hero.jce-hero {
+        padding: 55px 15px;
+    }
+
+    .dtu-hero.jce-hero h1 {
+        font-size: 32px;
+    }
+}
+
+
+/* ===== JCECE LE PREVIOUS PAPERS ===== */
+
+#papers .dtu-paper-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 540px);
+    justify-content: center;
+    margin-top: 35px;
+}
+
+#papers .dtu-paper-card {
+    background: #ffffff;
+    padding: 32px;
+    border: 1px solid #f1d5d5;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(69, 10, 10, 0.07);
+    transition: 0.3s ease;
+}
+
+#papers .dtu-paper-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(69, 10, 10, 0.12);
+}
+
+#papers .dtu-paper-card h3 {
+    color: #450a0a;
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+#papers .dtu-paper-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+#papers .dtu-year {
+    display: inline-block;
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.jce-paper-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 24px;
+}
+
+.jce-paper-years span {
+    background: #fff7ed;
+    color: #9a3412;
+    padding: 8px 13px;
+    border: 1px solid #fed7aa;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#papers .dtu-download-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #450a0a, #991b1b, #b45309);
+    color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+#papers .dtu-download-btn:hover {
+    background: #7f1d1d;
+    transform: translateY(-2px);
+}
+
+@media(max-width: 600px) {
+    #papers .dtu-paper-card {
+        padding: 22px;
+    }
+}
+
+

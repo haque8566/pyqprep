@@ -1,0 +1,696 @@
+/* DTU HERO */
+
+.dtu-hero {
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #101c3e, #2455bd);
+    color: white;
+}
+
+.dtu-tag {
+    display: inline-block;
+    padding: 9px 15px;
+    background: #ffffff20;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.dtu-hero h1 {
+    color: white;
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.dtu-hero h2 {
+    color: #93c5fd;
+    font-size: 25px;
+}
+
+.dtu-hero p {
+    color: #dbeafe;
+    line-height: 1.8;
+    max-width: 700px;
+    margin-top: 20px;
+}
+
+.dtu-hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.dtu-hero-buttons a {
+    padding: 14px 22px;
+    background: #3b82f6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* STATISTICS */
+
+.dtu-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: -30px 8% 0;
+    position: relative;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px #00000012;
+}
+
+.dtu-stats div {
+    text-align: center;
+}
+
+.dtu-stats h2 {
+    color: #2563eb;
+    font-size: 28px;
+}
+
+.dtu-stats p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* SECTIONS */
+
+.dtu-section {
+    padding: 75px 8%;
+}
+
+.dtu-light {
+    background: #f1f5f9;
+}
+
+.dtu-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dtu-heading span {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.dtu-heading h2 {
+    color: #172033;
+    font-size: 32px;
+    margin: 14px 0;
+}
+
+.dtu-heading p {
+    color: #64748b;
+}
+
+
+/* TABLE */
+
+.dtu-table-container {
+    overflow-x: auto;
+}
+
+.dtu-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dtu-table th,
+.dtu-table td {
+    padding: 17px 22px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.dtu-table th {
+    width: 35%;
+    background: #eff6ff;
+    color: #1e40af;
+}
+
+
+/* INFORMATION CARDS */
+
+.dtu-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.dtu-info-card {
+    padding: 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.dtu-info-card h3 {
+    color: #172033;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.dtu-info-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* SUBJECTS */
+
+.dtu-subject-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.dtu-subject-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.dtu-subject-card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.dtu-subject-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.dtu-subject-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* SEATS */
+
+.dtu-seat-box {
+    background: white;
+    text-align: center;
+    max-width: 450px;
+    margin: auto;
+    padding: 45px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px #00000010;
+}
+
+.dtu-seat-box h2 {
+    color: #2563eb;
+    font-size: 65px;
+}
+
+.dtu-seat-box p {
+    font-weight: 700;
+    color: #172033;
+}
+
+.dtu-seat-box span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.dtu-notice {
+    background: #eff6ff;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 8px;
+    color: #1e40af;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.dtu-bihar-card {
+    max-width: 800px;
+    margin: auto;
+}
+
+
+/* PAPERS */
+
+.dtu-paper-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.dtu-paper-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.dtu-year {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 800;
+}
+
+.dtu-paper-card h3 {
+    margin: 18px 0 10px;
+    color: #172033;
+}
+
+.dtu-paper-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.dtu-paper-status {
+    display: block;
+    color: #b45309;
+    font-size: 12px;
+    margin: 15px 0;
+}
+
+.dtu-disabled-btn {
+    width: 100%;
+    padding: 13px;
+    background: #e2e8f0;
+    color: #64748b;
+    border: none;
+    border-radius: 7px;
+    font-weight: 700;
+    cursor: not-allowed;
+}
+
+
+/* DOCUMENTS */
+
+.dtu-documents {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.dtu-documents a {
+    padding: 20px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.dtu-documents a:hover {
+    background: #dbeafe;
+}
+
+
+/* FOOTER */
+
+.dtu-footer {
+    background: #101c3e;
+    color: white;
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.dtu-footer h2 {
+    color: white;
+}
+
+.dtu-footer p {
+    color: #cbd5e1;
+    margin: 15px 0;
+}
+
+.dtu-footer a {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .dtu-info-grid,
+    .dtu-subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .dtu-hero h1 {
+        font-size: 32px;
+    }
+
+    .dtu-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .dtu-info-grid,
+    .dtu-subject-grid,
+    .dtu-paper-grid,
+    .dtu-documents {
+        grid-template-columns: 1fr;
+    }
+
+    .dtu-hero-buttons {
+        flex-direction: column;
+    }
+
+    .dtu-section {
+        padding: 55px 7%;
+    }
+
+}
+
+
+
+/* AGAIN CRETE FOR PAPER DETAILS  */
+
+/* COMMON PAPER NOTICE */
+
+.dtu-common-notice {
+    max-width: 1100px;
+    margin: 0 auto 35px;
+    padding: 18px;
+    background: #dbeafe;
+    color: #1e40af;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* BRANCH PAPER SECTION */
+
+.dtu-branch-papers {
+    max-width: 1100px;
+    margin: 0 auto 45px;
+}
+
+
+/* BRANCH HEADING */
+
+.dtu-branch-paper-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+.dtu-branch-paper-heading div > span {
+    display: block;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.dtu-branch-paper-heading h2 {
+    color: #172554;
+    font-size: 22px;
+    margin: 0;
+}
+
+.dtu-common-badge {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* TWO COLUMN PAPER GRID */
+
+.dtu-paper-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+
+/* PAPER CARD */
+
+.dtu-paper-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    padding: 21px;
+    transition: 0.25s;
+}
+
+.dtu-paper-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.06);
+}
+
+
+/* YEAR */
+
+.dtu-year {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+
+/* PAPER TITLE */
+
+.dtu-paper-card h3 {
+    color: #172554;
+    font-size: 20px;
+    margin-bottom: 9px;
+}
+
+
+/* DESCRIPTION */
+
+.dtu-paper-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+
+/* DOWNLOAD BUTTON */
+
+.dtu-download-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .dtu-paper-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dtu-branch-paper-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dtu-branch-paper-heading h2 {
+        font-size: 19px;
+    }
+
+    .dtu-common-badge {
+        white-space: normal;
+    }
+
+}
+
+
+/* syllabus */
+
+/* SYLLABUS GRID */
+
+.dtu-syllabus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.dtu-syllabus-card {
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.dtu-syllabus-card:hover {
+    transform: translateY(-4px);
+    border-color: #93c5fd;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+}
+
+.dtu-syllabus-card > span {
+    display: inline-block;
+    color: #2563eb;
+    background: #eff6ff;
+    padding: 8px 13px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.dtu-syllabus-card h3 {
+    color: #172554;
+    font-size: 19px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.dtu-syllabus-card p,
+.dtu-syllabus-card li {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.dtu-syllabus-card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.dtu-syllabus-card li {
+    margin-bottom: 5px;
+}
+
+@media(max-width: 650px) {
+    .dtu-syllabus-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* syllabus */
+/* ===== DTU CEE PREVIOUS PAPERS ===== */
+
+#previous-papers .dtu-paper-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 540px);
+    justify-content: center;
+    margin-top: 35px;
+}
+
+#previous-papers .dtu-paper-card {
+    background: #ffffff;
+    padding: 32px;
+    border: 1px solid #dbeafe;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+    transition: 0.3s ease;
+}
+
+#previous-papers .dtu-paper-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+}
+
+#previous-papers .dtu-paper-card h3 {
+    color: #172554;
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+#previous-papers .dtu-paper-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+#previous-papers .dtu-year {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+#previous-papers .dtu-paper-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 24px;
+}
+
+#previous-papers .dtu-paper-years span {
+    background: #eff6ff;
+    color: #1e40af;
+    padding: 8px 13px;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#previous-papers .dtu-download-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #1e3a8a, #0284c7);
+    color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+#previous-papers .dtu-download-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+@media(max-width: 600px) {
+    #previous-papers .dtu-paper-card {
+        padding: 22px;
+    }
+}

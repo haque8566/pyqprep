@@ -1,0 +1,450 @@
+/* ==========================================
+   SMVDU - VIOLET THEME
+========================================== */
+
+.smvdu-hero {
+    background: linear-gradient(135deg, #f5f3ff, #faf5ff);
+    border: 1px solid #ddd6fe;
+    border-radius: 22px;
+}
+
+.smvdu-hero h1 {
+    font-size: 42px;
+    color: #2e1065;
+    margin: 20px 0 12px;
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.smvdu-hero h2 {
+    color: #7c3aed;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.smvdu-hero p {
+    max-width: 720px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.smvdu-badge {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.smvdu-main-btn {
+    background: #7c3aed !important;
+    color: #ffffff !important;
+    border: none;
+}
+
+.smvdu-main-btn:hover {
+    background: #6d28d9 !important;
+}
+
+.smvdu-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #7c3aed;
+    border-radius: 9px;
+    color: #6d28d9;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.smvdu-outline-btn:hover {
+    background: #ede9fe;
+}
+
+.smvdu-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.smvdu-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #ddd6fe;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(76, 29, 149, 0.04);
+    line-height: 1.8;
+}
+
+.smvdu-content-card h3 {
+    color: #2e1065;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+
+/* INFORMATION GRID */
+
+.smvdu-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.smvdu-info-grid div {
+    background: #f5f3ff;
+    padding: 16px;
+    border: 1px solid #ddd6fe;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.smvdu-info-grid strong {
+    color: #7c3aed;
+    font-size: 13px;
+}
+
+.smvdu-info-grid span {
+    color: #2e1065;
+    font-weight: 700;
+}
+
+
+/* LISTS */
+
+.smvdu-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.smvdu-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* NOTES */
+
+.smvdu-note {
+    background: #f5f3ff;
+    border-left: 4px solid #7c3aed;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #4c1d95;
+    line-height: 1.7;
+}
+
+.smvdu-success-note {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #166534;
+    line-height: 1.7;
+}
+
+.smvdu-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 18px;
+    border-radius: 10px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+.smvdu-small-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* BRANCH CARDS */
+
+.smvdu-branch-card {
+    background: #ffffff;
+    border: 1px solid #ddd6fe;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.smvdu-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #7c3aed;
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.10);
+}
+
+.smvdu-branch-card .leet-state {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.smvdu-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #2e1065;
+}
+
+.smvdu-branch-card p {
+    color: #64748b;
+}
+
+
+/* TABLE */
+
+.smvdu-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.smvdu-table-wrap .leet-table {
+    min-width: 600px;
+}
+
+
+/* SYLLABUS ACCORDION */
+
+.smvdu-syllabus-card {
+    display: block;
+    background: #ffffff;
+    padding: 22px 25px;
+    border: 1px solid #ddd6fe;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 18px rgba(76, 29, 149, 0.03);
+}
+
+.smvdu-syllabus-card summary {
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 35px;
+    color: #2e1065;
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+.smvdu-syllabus-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.smvdu-syllabus-card summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -5px;
+    color: #7c3aed;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.smvdu-syllabus-card[open] summary::after {
+    content: "−";
+}
+
+
+/* DOWNLOAD BUTTON */
+
+.smvdu-download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    margin-top: 15px;
+    background: #7c3aed;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.smvdu-download-btn:hover {
+    background: #6d28d9;
+}
+
+
+/* ADMISSION STEPS */
+
+.smvdu-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd6fe;
+}
+
+.smvdu-step:last-child {
+    border-bottom: none;
+}
+
+.smvdu-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ede9fe;
+    color: #6d28d9;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.smvdu-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #2e1065;
+}
+
+.smvdu-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.smvdu-paper-card {
+    border: 1px solid #ddd6fe;
+}
+
+.smvdu-paper-card .leet-state {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.smvdu-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+
+/* OFFICIAL LINKS */
+
+.smvdu-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.smvdu-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #2e1065;
+    transition: 0.3s ease;
+}
+
+.smvdu-links-grid a:hover {
+    border-color: #7c3aed;
+    background: #f5f3ff;
+}
+
+.smvdu-links-grid strong {
+    color: #7c3aed;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.smvdu-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 13px;
+}
+
+.smvdu-disclaimer h3 {
+    color: #5b21b6;
+    margin-bottom: 10px;
+}
+
+.smvdu-disclaimer p {
+    color: #4c1d95;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .smvdu-hero h1 {
+        font-size: 32px;
+    }
+
+    .smvdu-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .smvdu-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .smvdu-hero {
+        padding: 22px;
+    }
+
+    .smvdu-hero h1 {
+        font-size: 28px;
+    }
+
+    .smvdu-hero h2 {
+        font-size: 17px;
+    }
+
+    .smvdu-hero p {
+        font-size: 14px;
+    }
+
+    .smvdu-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .smvdu-content-card {
+        padding: 18px;
+    }
+
+    .smvdu-syllabus-card {
+        padding: 18px;
+    }
+
+    .smvdu-syllabus-card summary {
+        font-size: 16px;
+    }
+
+    .smvdu-step {
+        gap: 12px;
+    }
+
+    .smvdu-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

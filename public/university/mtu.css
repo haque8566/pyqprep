@@ -1,0 +1,439 @@
+/* ==========================================
+   MTU MANIPUR TECHNICAL UNIVERSITY
+   NAVY BLUE + ORANGE THEME
+========================================== */
+
+.mtu-hero {
+    background: linear-gradient(135deg, #eff6ff, #fff7ed);
+    border: 1px solid #bfdbfe;
+    border-radius: 22px;
+}
+
+.mtu-hero h1 {
+    color: #172554;
+    font-size: 42px;
+    font-weight: 850;
+    margin: 20px 0 12px;
+}
+
+.mtu-hero h2 {
+    color: #c2410c;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.mtu-hero p {
+    color: #64748b;
+    max-width: 720px;
+    line-height: 1.8;
+}
+
+.mtu-badge {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.mtu-main-btn {
+    background: #172554 !important;
+    color: white !important;
+    border: none;
+}
+
+.mtu-main-btn:hover {
+    background: #1e3a8a !important;
+}
+
+.mtu-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #ea580c;
+    border-radius: 9px;
+    color: #c2410c;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.mtu-outline-btn:hover {
+    background: #fff7ed;
+}
+
+.mtu-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.mtu-content-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #bfdbfe;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(23, 37, 84, .05);
+    line-height: 1.8;
+}
+
+.mtu-content-card h3 {
+    color: #172554;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.mtu-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.mtu-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.mtu-info-grid div {
+    background: #eff6ff;
+    padding: 16px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mtu-info-grid strong {
+    color: #1d4ed8;
+    font-size: 13px;
+}
+
+.mtu-info-grid span {
+    color: #172554;
+    font-weight: 700;
+}
+
+
+/* LIST */
+
+.mtu-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.mtu-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* HIGHLIGHT */
+
+.mtu-highlight {
+    background: linear-gradient(135deg, #eff6ff, #fff7ed);
+    border: 1px solid #bfdbfe;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.mtu-highlight span {
+    color: #c2410c;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.mtu-highlight h3 {
+    font-size: 27px;
+    color: #172554;
+    margin: 10px 0;
+}
+
+.mtu-highlight p {
+    color: #475569;
+}
+
+
+/* NOTES */
+
+.mtu-note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #1e40af;
+    line-height: 1.7;
+}
+
+.mtu-warning {
+    background: #fff7ed;
+    border-left: 4px solid #ea580c;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+.mtu-contact {
+    color: #475569;
+    margin-top: 12px;
+}
+
+.mtu-contact strong {
+    color: #c2410c;
+}
+
+
+/* TABLE */
+
+.mtu-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.mtu-table-wrap .leet-table {
+    min-width: 450px;
+}
+
+
+/* TOTAL SEATS */
+
+.mtu-total-box {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.mtu-total-box h3 {
+    font-size: 38px;
+    color: #c2410c;
+}
+
+
+/* STEPS */
+
+.mtu-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #dbeafe;
+}
+
+.mtu-step:last-child {
+    border-bottom: none;
+}
+
+.mtu-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.mtu-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #172554;
+}
+
+
+/* BRANCH CARDS */
+
+.mtu-branch-card {
+    background: white;
+    border: 1px solid #bfdbfe;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.mtu-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #ea580c;
+    box-shadow: 0 10px 25px rgba(234, 88, 12, .10);
+}
+
+.mtu-branch-card .leet-state {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.mtu-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #172554;
+}
+
+.mtu-branch-card p {
+    color: #64748b;
+}
+
+.mtu-branch-card strong {
+    color: #c2410c;
+    font-size: 14px;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.mtu-paper-card {
+    border: 1px solid #bfdbfe;
+}
+
+.mtu-paper-card .leet-state {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.mtu-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.mtu-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.mtu-year-list span {
+    padding: 10px 16px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.mtu-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.mtu-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mtu-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #172554;
+    transition: .3s;
+}
+
+.mtu-links-grid a:hover {
+    border-color: #ea580c;
+    background: #fff7ed;
+}
+
+.mtu-links-grid strong {
+    color: #c2410c;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.mtu-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 13px;
+}
+
+.mtu-disclaimer h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.mtu-disclaimer p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .mtu-hero h1 {
+        font-size: 32px;
+    }
+
+    .mtu-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mtu-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .mtu-hero {
+        padding: 22px;
+    }
+
+    .mtu-hero h1 {
+        font-size: 28px;
+    }
+
+    .mtu-hero h2 {
+        font-size: 17px;
+    }
+
+    .mtu-hero p {
+        font-size: 14px;
+    }
+
+    .mtu-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mtu-content-card {
+        padding: 18px;
+    }
+
+    .mtu-step {
+        gap: 12px;
+    }
+
+    .mtu-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

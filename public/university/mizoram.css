@@ -1,0 +1,406 @@
+/* ==========================================
+   MIZORAM UNIVERSITY PAGE
+========================================== */
+
+.mizoram-hero {
+    background: linear-gradient(135deg, #eff6ff, #f8fafc);
+    border: 1px solid #dbeafe;
+    border-radius: 22px;
+}
+
+.mizoram-hero h1 {
+    font-size: 42px;
+    color: #0f172a;
+    margin: 20px 0 10px;
+    font-weight: 800;
+}
+
+.mizoram-hero h2 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.mizoram-hero p {
+    max-width: 720px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.mizoram-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.mizoram-outline-btn:hover {
+    background: #eff6ff;
+}
+
+.mizoram-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.mizoram-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+    line-height: 1.8;
+}
+
+.mizoram-content-card h3 {
+    color: #0f172a;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+
+/* INFORMATION GRID */
+
+.mizoram-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.mizoram-info-grid div {
+    background: #f8fafc;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mizoram-info-grid strong {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.mizoram-info-grid span {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+
+/* LISTS */
+
+.mizoram-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.mizoram-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* NOTES */
+
+.mizoram-note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #334155;
+    line-height: 1.7;
+}
+
+.mizoram-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f59e0b;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #92400e;
+    line-height: 1.7;
+}
+
+
+/* BRANCH CARDS */
+
+.mizoram-branch-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.mizoram-branch-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.09);
+}
+
+.mizoram-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+}
+
+.mizoram-branch-card .leet-card-info {
+    margin-top: auto;
+}
+
+.mizoram-branch-card .leet-card-info strong {
+    color: #2563eb;
+    font-size: 17px;
+}
+
+
+/* TABLE */
+
+.mizoram-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mizoram-table-wrap .leet-table {
+    min-width: 550px;
+}
+
+
+/* SYLLABUS CARDS */
+
+.mizoram-syllabus-card {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.03);
+}
+
+.mizoram-syllabus-card h3 {
+    color: #1d4ed8;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.mizoram-syllabus-card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.mizoram-syllabus-btn {
+    display: inline-flex;
+    padding: 12px 18px;
+    margin-top: 15px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 650;
+    transition: 0.3s;
+}
+
+.mizoram-syllabus-btn:hover {
+    background: #1d4ed8;
+}
+
+.mizoram-status {
+    display: inline-block;
+    padding: 9px 14px;
+    background: #fff7ed;
+    color: #9a3412;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.mizoram-small-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+
+/* ADMISSION STEPS */
+
+.mizoram-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mizoram-step:last-child {
+    border-bottom: none;
+}
+
+.mizoram-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.mizoram-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+}
+
+.mizoram-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.mizoram-paper-card {
+    border: 1px solid #bfdbfe;
+}
+
+.mizoram-paper-card:hover {
+    border-color: #2563eb;
+}
+
+.mizoram-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+
+/* OFFICIAL LINKS */
+
+.mizoram-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mizoram-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #0f172a;
+    transition: 0.3s ease;
+}
+
+.mizoram-links-grid a:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+.mizoram-links-grid strong {
+    color: #2563eb;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.mizoram-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 13px;
+}
+
+.mizoram-disclaimer h3 {
+    color: #9a3412;
+    margin-bottom: 10px;
+}
+
+.mizoram-disclaimer p {
+    color: #7c2d12;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+    .mizoram-hero h1 {
+        font-size: 32px;
+    }
+
+    .mizoram-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mizoram-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .mizoram-hero {
+        padding: 22px;
+    }
+
+    .mizoram-hero h1 {
+        font-size: 27px;
+    }
+
+    .mizoram-hero h2 {
+        font-size: 17px;
+    }
+
+    .mizoram-hero p {
+        font-size: 14px;
+    }
+
+    .mizoram-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mizoram-content-card {
+        padding: 18px;
+    }
+
+    .mizoram-syllabus-card {
+        padding: 18px;
+    }
+
+    .mizoram-step {
+        gap: 12px;
+    }
+
+    .mizoram-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

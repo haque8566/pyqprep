@@ -1,0 +1,431 @@
+/* =====================================
+   TAMIL NADU TNLEA
+   BLUE + TEAL THEME
+===================================== */
+
+.tnea-hero {
+    background: linear-gradient(135deg, #eff6ff, #ecfeff);
+    border: 1px solid #bae6fd;
+    border-radius: 22px;
+}
+
+.tnea-hero h1 {
+    color: #172554;
+    font-size: 42px;
+    font-weight: 850;
+    margin: 20px 0 12px;
+}
+
+.tnea-hero h2 {
+    color: #0f766e;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.tnea-hero p {
+    color: #64748b;
+    max-width: 720px;
+    line-height: 1.8;
+}
+
+.tnea-badge {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.tnea-main-btn {
+    background: #0f766e !important;
+    color: white !important;
+    border: none;
+}
+
+.tnea-main-btn:hover {
+    background: #115e59 !important;
+}
+
+.tnea-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #0f766e;
+    border-radius: 9px;
+    color: #0f766e;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.tnea-outline-btn:hover {
+    background: #ccfbf1;
+}
+
+.tnea-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.tnea-content-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #bae6fd;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(15, 118, 110, .05);
+    line-height: 1.8;
+}
+
+.tnea-content-card h3 {
+    color: #172554;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.tnea-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.tnea-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.tnea-info-grid div {
+    background: #f0fdfa;
+    padding: 16px;
+    border: 1px solid #ccfbf1;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tnea-info-grid strong {
+    color: #0f766e;
+    font-size: 13px;
+}
+
+.tnea-info-grid span {
+    color: #172554;
+    font-weight: 700;
+}
+
+
+/* LIST */
+
+.tnea-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.tnea-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* HIGHLIGHT */
+
+.tnea-highlight {
+    background: linear-gradient(135deg, #ccfbf1, #eff6ff);
+    border: 1px solid #99f6e4;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.tnea-highlight span {
+    color: #0f766e;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.tnea-highlight h3 {
+    font-size: 30px;
+    color: #172554;
+    margin: 10px 0;
+}
+
+.tnea-highlight p {
+    color: #475569;
+}
+
+
+/* NOTES */
+
+.tnea-note {
+    background: #ecfeff;
+    border-left: 4px solid #0891b2;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #155e75;
+    line-height: 1.7;
+}
+
+.tnea-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+.tnea-warning h3 {
+    color: #9a3412;
+}
+
+.tnea-success {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #166534;
+    line-height: 1.7;
+}
+
+
+/* STEPS */
+
+.tnea-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #ccfbf1;
+}
+
+.tnea-step:last-child {
+    border-bottom: none;
+}
+
+.tnea-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ccfbf1;
+    color: #0f766e;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.tnea-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #172554;
+}
+
+.tnea-step p {
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* TABLE */
+
+.tnea-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.tnea-table-wrap .leet-table {
+    min-width: 500px;
+}
+
+
+/* BRANCH CARDS */
+
+.tnea-branch-card {
+    background: white;
+    border: 1px solid #bae6fd;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.tnea-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #0f766e;
+    box-shadow: 0 10px 25px rgba(15, 118, 110, .10);
+}
+
+.tnea-branch-card .leet-state {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.tnea-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #172554;
+}
+
+.tnea-branch-card p {
+    color: #64748b;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.tnea-paper-card {
+    border: 1px solid #bae6fd;
+}
+
+.tnea-paper-card .leet-state {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.tnea-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.tnea-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tnea-year-list span {
+    padding: 10px 16px;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    color: #0e7490;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.tnea-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.tnea-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.tnea-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #172554;
+    transition: .3s;
+}
+
+.tnea-links-grid a:hover {
+    border-color: #0f766e;
+    background: #ecfeff;
+}
+
+.tnea-links-grid strong {
+    color: #0f766e;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.tnea-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    border-radius: 13px;
+}
+
+.tnea-disclaimer h3 {
+    color: #0e7490;
+    margin-bottom: 10px;
+}
+
+.tnea-disclaimer p {
+    color: #155e75;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .tnea-hero h1 {
+        font-size: 32px;
+    }
+
+    .tnea-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tnea-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .tnea-hero {
+        padding: 22px;
+    }
+
+    .tnea-hero h1 {
+        font-size: 28px;
+    }
+
+    .tnea-hero h2 {
+        font-size: 17px;
+    }
+
+    .tnea-hero p {
+        font-size: 14px;
+    }
+
+    .tnea-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tnea-content-card {
+        padding: 18px;
+    }
+
+    .tnea-step {
+        gap: 12px;
+    }
+
+    .tnea-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

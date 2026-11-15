@@ -1,0 +1,425 @@
+/* ==========================================
+   CENTRAL UNIVERSITY OF HARYANA PAGE
+========================================== */
+
+.cuh-hero {
+    background: linear-gradient(135deg, rgb(225, 117, 210), #f8fafc);
+    border: 1px solid #bfdbfe;
+    border-radius: 22px;
+}
+
+.cuh-hero h1 {
+    font-size: 42px;
+    color: #0f172a;
+    margin: 20px 0 10px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.cuh-hero h2 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.cuh-hero p {
+    max-width: 720px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.cuh-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cuh-outline-btn:hover {
+    background: #eff6ff;
+}
+
+.cuh-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.cuh-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+    line-height: 1.8;
+}
+
+.cuh-content-card h3 {
+    color: #0f172a;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+
+/* INFORMATION GRID */
+
+.cuh-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.cuh-info-grid div {
+    background: #f8fafc;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cuh-info-grid strong {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.cuh-info-grid span {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+
+/* LISTS */
+
+.cuh-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.cuh-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* NOTES */
+
+.cuh-note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #334155;
+    line-height: 1.7;
+}
+
+.cuh-small-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+.cuh-subheading {
+    margin-top: 30px;
+    color: #0f172a;
+}
+
+
+/* BRANCH CARDS */
+
+.cuh-branch-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.cuh-branch-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.09);
+}
+
+.cuh-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+}
+
+.cuh-branch-card .leet-card-info {
+    margin-top: auto;
+}
+
+.cuh-branch-card .leet-card-info strong {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+
+/* TABLE */
+
+.cuh-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.cuh-table-wrap .leet-table {
+    min-width: 650px;
+}
+
+.cuh-total-row {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+
+/* SYLLABUS ACCORDION */
+
+.cuh-syllabus-card {
+    display: block;
+    background: #ffffff;
+    padding: 22px 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.03);
+}
+
+.cuh-syllabus-card summary {
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 35px;
+    color: #1e293b;
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.cuh-syllabus-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.cuh-syllabus-card summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: -5px;
+    color: #2563eb;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.cuh-syllabus-card[open] summary::after {
+    content: "−";
+}
+
+
+/* OFFICIAL SYLLABUS DOWNLOAD */
+
+.cuh-syllabus-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    margin-top: 15px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cuh-syllabus-download:hover {
+    background: #1d4ed8;
+}
+
+
+/* ADMISSION STEPS */
+
+.cuh-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.cuh-step:last-child {
+    border-bottom: none;
+}
+
+.cuh-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.cuh-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+}
+
+.cuh-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.cuh-paper-card {
+    border: 1px solid #bfdbfe;
+}
+
+.cuh-paper-card:hover {
+    border-color: #2563eb;
+}
+
+.cuh-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+
+/* OFFICIAL LINKS */
+
+.cuh-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.cuh-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #0f172a;
+    transition: 0.3s ease;
+}
+
+.cuh-links-grid a:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+.cuh-links-grid strong {
+    color: #2563eb;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.cuh-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 13px;
+}
+
+.cuh-disclaimer h3 {
+    color: #9a3412;
+    margin-bottom: 10px;
+}
+
+.cuh-disclaimer p {
+    color: #7c2d12;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+    .cuh-hero h1 {
+        font-size: 32px;
+    }
+
+    .cuh-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cuh-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .cuh-hero {
+        padding: 22px;
+    }
+
+    .cuh-hero h1 {
+        font-size: 27px;
+    }
+
+    .cuh-hero h2 {
+        font-size: 17px;
+    }
+
+    .cuh-hero p {
+        font-size: 14px;
+    }
+
+    .cuh-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cuh-content-card {
+        padding: 18px;
+    }
+
+    .cuh-syllabus-card {
+        padding: 18px;
+    }
+
+    .cuh-syllabus-card summary {
+        font-size: 16px;
+    }
+
+    .cuh-step {
+        gap: 12px;
+    }
+
+    .cuh-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

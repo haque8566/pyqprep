@@ -1,0 +1,34 @@
+<nav class="navbar">
+
+    <div class="logo">
+        <h2>PyqPrep</h2>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle Menu"
+        aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <div class="nav-links" id="navLinks">
+
+        <a href="/" class="anchor">Home</a>
+
+        <a href="/contact" class="anchor">Contact us</a>
+
+        <a href="/about" class="anchor">About</a>
+
+        <% if (typeof currentUser !== 'undefined' && currentUser) { %>
+            <span class="anchor" style="color: #60a5fa;"><i class="fa-solid fa-circle-user"></i> <%= currentUser.name.split(' ')[0] %></span>
+            <a href="/logout" class="headbutton">Logout</a>
+        <% } else { %>
+            <a href="/signin" class="headbutton">Sign In</a>
+        <% } %>
+
+    </div>
+
+</nav>

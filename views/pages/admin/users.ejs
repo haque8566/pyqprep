@@ -1,0 +1,88 @@
+<% layout("../layout/boilerplate") %>
+
+<div class="admin-wrapper">
+    <div class="admin-container">
+
+        <!-- Admin Top Navigation -->
+        <div class="admin-topbar">
+            <div class="admin-topbar-title">
+                <h1><i class="fa-solid fa-users"></i> User Management</h1>
+                <p>View, promote/demote, and manage all registered student and admin accounts.</p>
+            </div>
+            <div class="admin-nav-tabs">
+                <a href="/admin" class="admin-nav-btn"><i class="fa-solid fa-chart-pie"></i> Overview</a>
+                <a href="/admin/users" class="admin-nav-btn active"><i class="fa-solid fa-users"></i> Users</a>
+                <a href="/admin/messages" class="admin-nav-btn"><i class="fa-solid fa-envelope"></i> Messages</a>
+                <a href="/admin/papers" class="admin-nav-btn"><i class="fa-solid fa-file-pdf"></i> PYQ Papers</a>
+                <a href="/" class="admin-nav-btn" style="background: #334155;"><i class="fa-solid fa-globe"></i> View Site</a>
+                <a href="/admin/logout" class="admin-nav-btn" style="background: #dc2626;"><i class="fa-solid fa-power-off"></i> Logout</a>
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <div class="admin-card-header">
+                <h2>All Registered Users (<%= users.length %>)</h2>
+            </div>
+            <div class="admin-card-body p-0">
+                <% if (users.length === 0) { %>
+                    <p class="text-muted text-center py-4 mb-0">No users found.</p>
+                <% } else { %>
+                    <div class="admin-table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Joined Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <% users.forEach((u, index) => { %>
+                                    <tr>
+                                        <td><%= index + 1 %></td>
+                                        <td><strong><%= u.name %></strong></td>
+                                        <td><%= u.email %></td>
+                                        <td>
+                                            <% if (u.role === 'admin') { %>
+                                                <span class="admin-badge badge-admin"><i class="fa-solid fa-shield"></i> Admin</span>
+                                            <% } else { %>
+                                                <span class="admin-badge badge-user"><i class="fa-solid fa-user"></i> Student</span>
+                                            <% } %>
+                                        </td>
+                                        <td class="text-muted"><%= new Date(u.createdAt).toLocaleDateString() %></td>
+                                        <td>
+                                            <div class="d-flex gap-2">
+                                                <% if (currentUser._id.toString() !== u._id.toString()) { %>
+                                                    <form action="/admin/users/<%= u._id %>/role" method="POST" style="display:inline;">
+                                                        <button type="submit" class="admin-btn-action btn-role">
+                                                            <% if (u.role === 'admin') { %>
+                                                                <i class="fa-solid fa-arrow-down"></i> Demote to Student
+                                                            <% } else { %>
+                                                                <i class="fa-solid fa-arrow-up"></i> Promote to Admin
+                                                            <% } %>
+                                                        </button>
+                                                    </form>
+                                                    <form action="/admin/users/<%= u._id %>/delete" method="POST" style="display:inline;" onsubmit="return confirm('Are you sure you want to delete this user?');">
+                                                        <button type="submit" class="admin-btn-action btn-delete">
+                                                            <i class="fa-solid fa-trash"></i> Delete
+                                                        </button>
+                                                    </form>
+                                                <% } else { %>
+                                                    <span class="text-muted small fst-italic">(You - Active)</span>
+                                                <% } %>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                <% }) %>
+                            </tbody>
+                        </table>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+
+    </div>
+</div>

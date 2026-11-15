@@ -1,0 +1,220 @@
+<% layout("../layout/boilerplate.ejs") %>
+
+<style>
+    .about-hero {
+        margin-top:10vh ;
+        background: linear-gradient(135deg, #eef2ff, #f8f9ff);
+        padding: 70px 20px;
+        text-align: center;
+        border-radius: 15px;
+    }
+
+    .about-hero h1 {
+        font-size: 42px;
+        font-weight: 800;
+        color: #252b60;
+    }
+
+    .about-hero span {
+        color: #4361ee;
+    }
+
+    .about-section {
+        padding: 55px 0;
+    }
+
+    .about-card {
+        border: none;
+        border-radius: 15px;
+        padding: 25px;
+        height: 100%;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        transition: 0.3s;
+    }
+
+    .about-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .about-icon {
+        font-size: 35px;
+        color: #4361ee;
+        margin-bottom: 15px;
+    }
+
+    .about-card h4 {
+        font-weight: 700;
+        margin-bottom: 12px;
+    }
+
+    .about-card p {
+        color: #6c757d;
+        line-height: 1.7;
+    }
+
+    .about-highlight {
+        background: #f1f4ff;
+        border-radius: 15px;
+        padding: 35px;
+    }
+
+    .about-btn {
+        background: #4361ee;
+        color: white;
+        padding: 12px 28px;
+        border-radius: 30px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 600;
+    }
+
+    .about-btn:hover {
+        background: #3046c5;
+        color: white;
+    }
+</style>
+
+<!-- HERO SECTION -->
+<div class="container about-section">
+
+    <div class="about-hero">
+        <h1>About <span>PyqPrep</span></h1>
+
+        <p class="text-muted mt-3 fs-5">
+            Your Learning Partner for Previous Year Question Papers.
+        </p>
+
+        <p class="text-secondary mt-3">
+            Making exam preparation easier, smarter and accessible
+            for every student.
+        </p>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="row align-items-center mt-5 g-4">
+
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-3">Who We Are?</h2>
+
+            <p class="text-muted lh-lg">
+                pyqHub is an educational platform designed to help
+                students find previous year question papers for
+                various lateral entry engineering entrance examinations.
+            </p>
+
+            <p class="text-muted lh-lg">
+                Our goal is to make exam preparation easier by
+                providing students with a simple platform where
+                they can explore and access previous year papers
+                branch-wise and examination-wise.
+            </p>
+        </div>
+
+        <div class="col-md-6">
+            <div class="about-highlight">
+                <h3 class="fw-bold mb-3">Our Mission</h3>
+
+                <p class="text-muted lh-lg">
+                    Our mission is to make educational resources
+                    accessible to everyone and help students
+                    prepare confidently for their entrance examinations.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FEATURES -->
+    <div class="about-section text-center">
+
+        <h2 class="fw-bold">Why Choose pyqHub?</h2>
+
+        <p class="text-muted mb-5">
+            Everything students need in one place.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+
+                    <h4>Previous Year Papers</h4>
+
+                    <p>
+                        Explore previous year question papers
+                        to understand exam patterns and practice
+                        important questions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <h4>Student Focused</h4>
+
+                    <p>
+                        A simple and organized platform designed
+                        to make finding educational resources easier.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-download"></i>
+                    </div>
+
+                    <h4>Easy Access</h4>
+
+                    <p>
+                        Find and access available question papers
+                        without unnecessary registration.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- OUR COMMITMENT -->
+    <div class="about-highlight text-center mb-5">
+
+        <h2 class="fw-bold mb-3">Our Commitment</h2>
+
+        <p class="text-muted lh-lg">
+            We aim to continuously improve pyqHub by organizing
+            useful educational resources and making them easier
+            for students to access. We also encourage students
+            to verify examination details through official sources.
+        </p>
+
+        <a href="/leet" class="about-btn mt-3">
+            Explore Question Papers
+        </a>
+
+    </div>
+
+    <!-- CONTACT -->
+    <div class="text-center mb-4">
+
+        <h3 class="fw-bold">Have Questions or Suggestions?</h3>
+
+        <p class="text-muted">
+            We would love to hear from you.
+        </p>
+
+        <a href="/contact" class="btn btn-outline-primary rounded-pill px-4">
+            Contact Us
+        </a>
+
+    </div>
+
+</div>

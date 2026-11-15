@@ -1,0 +1,156 @@
+/* KARNATAKA DCET - NAVY & CYAN THEME */
+
+.dtu-hero.kd-hero {
+    background: linear-gradient(135deg, #082f49, #075985, #0891b2);
+    padding: 85px 20px;
+    min-height: 470px;
+    box-sizing: border-box;
+    text-align: center !important;
+    border-bottom: 5px solid #22d3ee;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.dtu-hero.kd-hero h1,
+.dtu-hero.kd-hero h2 {
+    color: white;
+    text-align: center;
+}
+
+.dtu-hero.kd-hero p {
+    color: #cffafe;
+    max-width: 750px;
+    width: 100%;
+    margin: 15px auto !important;
+    text-align: center !important;
+    line-height: 1.8;
+}
+
+.dtu-hero.kd-hero .dtu-tag {
+    background: #cffafe;
+    color: #075985;
+}
+
+.dtu-hero.kd-hero .dtu-hero-buttons {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    margin: 25px auto 0 !important;
+    flex-wrap: wrap;
+}
+
+.dtu-hero.kd-hero .dtu-hero-buttons a {
+    background: #22d3ee;
+    color: #082f49;
+    border-radius: 8px;
+}
+
+.dtu-hero.kd-hero .dtu-hero-buttons a:hover {
+    background: white;
+    color: #075985;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 600px) {
+    .dtu-hero.kd-hero {
+        padding: 55px 15px;
+    }
+
+    .dtu-hero.kd-hero h1 {
+        font-size: 32px;
+    }
+}
+
+
+
+
+/* ===== KARNATAKA DCET PAPERS ===== */
+
+#papers .dtu-paper-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 540px);
+    justify-content: center;
+    margin-top: 35px;
+}
+
+#papers .dtu-paper-card {
+    background: #ffffff;
+    padding: 32px;
+    border: 1px solid #bae6fd;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(8, 47, 73, 0.07);
+    transition: 0.3s ease;
+}
+
+#papers .dtu-paper-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(8, 47, 73, 0.12);
+}
+
+#papers .dtu-paper-card h3 {
+    color: #082f49;
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+#papers .dtu-paper-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+#papers .dtu-year {
+    display: inline-block;
+    background: #cffafe;
+    color: #155e75;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.kd-paper-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 24px;
+}
+
+.kd-paper-years span {
+    background: #ecfeff;
+    color: #0e7490;
+    padding: 8px 13px;
+    border: 1px solid #a5f3fc;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#papers .dtu-download-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #082f49, #075985, #0891b2);
+    color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+#papers .dtu-download-btn:hover {
+    background: #075985;
+    transform: translateY(-2px);
+}
+
+@media(max-width: 600px) {
+    #papers .dtu-paper-card {
+        padding: 22px;
+    }
+}

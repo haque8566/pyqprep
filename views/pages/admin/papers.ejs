@@ -1,0 +1,121 @@
+<% layout("../layout/boilerplate") %>
+
+<div class="admin-wrapper">
+    <div class="admin-container">
+
+        <!-- Admin Top Navigation -->
+        <div class="admin-topbar">
+            <div class="admin-topbar-title">
+                <h1><i class="fa-solid fa-file-pdf"></i> Manage PYQ Papers</h1>
+                <p>Upload new Previous Year Questions entries and manage exam resources.</p>
+            </div>
+            <div class="admin-nav-tabs">
+                <a href="/admin" class="admin-nav-btn"><i class="fa-solid fa-chart-pie"></i> Overview</a>
+                <a href="/admin/users" class="admin-nav-btn"><i class="fa-solid fa-users"></i> Users</a>
+                <a href="/admin/messages" class="admin-nav-btn"><i class="fa-solid fa-envelope"></i> Messages</a>
+                <a href="/admin/papers" class="admin-nav-btn active"><i class="fa-solid fa-file-pdf"></i> PYQ Papers</a>
+                <a href="/" class="admin-nav-btn" style="background: #334155;"><i class="fa-solid fa-globe"></i> View Site</a>
+                <a href="/admin/logout" class="admin-nav-btn" style="background: #dc2626;"><i class="fa-solid fa-power-off"></i> Logout</a>
+            </div>
+        </div>
+
+        <!-- Add Paper Card -->
+        <div class="admin-card">
+            <div class="admin-card-header">
+                <h2><i class="fa-solid fa-cloud-arrow-up text-primary"></i> Add New PYQ Resource</h2>
+            </div>
+            <div class="admin-card-body">
+                <form action="/admin/papers/add" method="POST">
+                    <div class="admin-form-grid">
+                        <div class="form-group">
+                            <label>Paper Title / Subject</label>
+                            <input type="text" name="title" placeholder="e.g. Mathematics - I, Physics 2024" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Exam Category</label>
+                            <select name="category" required>
+                                <option value="LEET Entrance">LEET Entrance</option>
+                                <option value="JEE Main">JEE Main</option>
+                                <option value="WBJEE">WBJEE</option>
+                                <option value="Jamia Annual">Jamia Annual</option>
+                                <option value="Jamia Semester">Jamia Semester</option>
+                                <option value="DTU LEET">DTU LEET</option>
+                                <option value="UPTAC / AKTU">UPTAC / AKTU</option>
+                                <option value="Other University">Other University</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Year / Semester</label>
+                            <input type="text" name="year" placeholder="e.g. 2023-2024, 3rd Sem">
+                        </div>
+                        <div class="form-group">
+                            <label>PDF / Drive Link</label>
+                            <input type="url" name="downloadLink" placeholder="https://drive.google.com/...">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-add">
+                        <i class="fa-solid fa-plus"></i> Add PYQ Entry
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Papers List -->
+        <div class="admin-card">
+            <div class="admin-card-header">
+                <h2>All Uploaded Papers (<%= papers.length %>)</h2>
+            </div>
+            <div class="admin-card-body p-0">
+                <% if (papers.length === 0) { %>
+                    <p class="text-muted text-center py-5 mb-0">No papers added yet. Use the form above to add your first PYQ entry.</p>
+                <% } else { %>
+                    <div class="admin-table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Title</th>
+                                    <th>Category</th>
+                                    <th>Year / Sem</th>
+                                    <th>Resource Link</th>
+                                    <th>Date Added</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <% papers.forEach((paper, index) => { %>
+                                    <tr>
+                                        <td><%= index + 1 %></td>
+                                        <td><strong><%= paper.title %></strong></td>
+                                        <td>
+                                            <span class="admin-badge badge-category"><%= paper.category %></span>
+                                        </td>
+                                        <td class="text-muted"><%= paper.year || 'N/A' %></td>
+                                        <td>
+                                            <% if (paper.downloadLink) { %>
+                                                <a href="<%= paper.downloadLink %>" target="_blank" class="text-primary text-decoration-none">
+                                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Link
+                                                </a>
+                                            <% } else { %>
+                                                <span class="text-muted small">No link</span>
+                                            <% } %>
+                                        </td>
+                                        <td class="text-muted small"><%= new Date(paper.createdAt).toLocaleDateString() %></td>
+                                        <td>
+                                            <form action="/admin/papers/<%= paper._id %>/delete" method="POST" style="display:inline;" onsubmit="return confirm('Delete this paper?');">
+                                                <button type="submit" class="admin-btn-action btn-delete">
+                                                    <i class="fa-solid fa-trash"></i> Delete
+                                                </button>
+                                            </form>
+                                        </td>
+                                    </tr>
+                                <% }) %>
+                            </tbody>
+                        </table>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,326 @@
+/* ==================================
+   TEZPUR UNIVERSITY PAGE
+================================== */
+
+.tezpur-hero {
+    background: linear-gradient(135deg, #eff6ff, #f8fafc);
+    border: 1px solid #dbeafe;
+    border-radius: 22px;
+}
+
+.tezpur-hero h1 {
+    font-size: 42px;
+    color: #0f172a;
+    margin: 20px 0 10px;
+}
+
+.tezpur-hero h2 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.tezpur-hero p {
+    max-width: 700px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.tezpur-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tezpur-outline-btn:hover {
+    background: #eff6ff;
+}
+
+.tezpur-stats {
+    margin-top: 25px;
+}
+
+.tezpur-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+    line-height: 1.8;
+}
+
+.tezpur-content-card h3 {
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.tezpur-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.tezpur-info-grid div {
+    background: #f8fafc;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tezpur-info-grid strong {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.tezpur-info-grid span {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.tezpur-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.tezpur-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.7;
+}
+
+.tezpur-note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #334155;
+    line-height: 1.7;
+}
+
+.tezpur-branch-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.tezpur-branch-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.09);
+}
+
+.tezpur-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+}
+
+.tezpur-branch-card .leet-card-info {
+    margin-top: auto;
+}
+
+.tezpur-branch-card .leet-card-info strong {
+    color: #2563eb;
+    font-size: 19px;
+}
+
+.tezpur-small-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 12px;
+    line-height: 1.7;
+}
+
+.tezpur-syllabus-card {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.03);
+}
+
+.tezpur-syllabus-card h3 {
+    color: #1d4ed8;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.tezpur-syllabus-card h4 {
+    color: #0f172a;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.tezpur-syllabus-card p {
+    color: #64748b;
+}
+
+.tezpur-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tezpur-step:last-child {
+    border-bottom: none;
+}
+
+.tezpur-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.tezpur-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+}
+
+.tezpur-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.tezpur-paper-card {
+    border: 1px solid #bfdbfe;
+}
+
+.tezpur-paper-card:hover {
+    border-color: #2563eb;
+}
+
+.tezpur-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.tezpur-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #0f172a;
+    transition: 0.3s ease;
+}
+
+.tezpur-links-grid a:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+.tezpur-links-grid strong {
+    color: #2563eb;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.tezpur-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 13px;
+}
+
+.tezpur-disclaimer h3 {
+    color: #9a3412;
+    margin-bottom: 10px;
+}
+
+.tezpur-disclaimer p {
+    color: #7c2d12;
+    line-height: 1.8;
+}
+
+
+/* ==================================
+   TABLET
+================================== */
+
+@media (max-width: 768px) {
+
+    .tezpur-hero h1 {
+        font-size: 32px;
+    }
+
+    .tezpur-info-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .tezpur-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==================================
+   MOBILE
+================================== */
+
+@media (max-width: 480px) {
+
+    .tezpur-hero {
+        padding: 22px;
+    }
+
+    .tezpur-hero h1 {
+        font-size: 27px;
+    }
+
+    .tezpur-hero h2 {
+        font-size: 17px;
+    }
+
+    .tezpur-hero p {
+        font-size: 14px;
+    }
+
+    .tezpur-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tezpur-content-card {
+        padding: 18px;
+    }
+
+    .tezpur-syllabus-card {
+        padding: 18px;
+    }
+
+    .tezpur-step {
+        gap: 12px;
+    }
+
+    .tezpur-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

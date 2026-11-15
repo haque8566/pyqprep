@@ -1,0 +1,658 @@
+/* ======================================
+   WBJEE PAGE - GREEN + NAVY THEME
+====================================== */
+
+.wbjee-hero {
+    padding: 55px 45px;
+    margin: 30px 0;
+    background: linear-gradient(135deg, #ecfdf5, #eff6ff);
+    border: 1px solid #a7f3d0;
+    border-radius: 22px;
+}
+
+.wbjee-badge {
+    display: inline-block;
+    background: #d1fae5;
+    color: #047857;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.wbjee-hero h1 {
+    font-size: 45px;
+    font-weight: 850;
+    color: #102a43;
+    margin: 20px 0 5px;
+}
+
+.wbjee-hero h2 {
+    color: #047857;
+    font-size: 21px;
+}
+
+.wbjee-hero p {
+    color: #64748b;
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+.wbjee-hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.wbjee-btn-primary,
+.wbjee-btn-outline {
+    display: inline-block;
+    padding: 14px 23px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.wbjee-btn-primary {
+    background: #047857;
+    color: white;
+}
+
+.wbjee-btn-primary:hover {
+    background: #065f46;
+    color: white;
+}
+
+.wbjee-btn-outline {
+    border: 1px solid #047857;
+    color: #047857;
+}
+
+.wbjee-btn-outline:hover {
+    background: #d1fae5;
+}
+
+
+/* STATS */
+
+.wbjee-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.wbjee-stat {
+    text-align: center;
+    padding: 22px;
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 13px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.04);
+}
+
+.wbjee-stat h3 {
+    color: #047857;
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.wbjee-stat p {
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* SECTIONS */
+
+.wbjee-section {
+    margin: 65px 0;
+}
+
+.wbjee-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.wbjee-heading span {
+    color: #059669;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.wbjee-heading h2 {
+    color: #102a43;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.wbjee-heading p {
+    color: #64748b;
+}
+
+
+/* CONTENT */
+
+.wbjee-content {
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 15px;
+    padding: 30px;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(0,0,0,.04);
+}
+
+.wbjee-content h3 {
+    color: #102a43;
+    margin: 25px 0 12px;
+}
+
+.wbjee-content h3:first-child {
+    margin-top: 0;
+}
+
+.wbjee-content p {
+    color: #475569;
+}
+
+
+/* INFO GRID */
+
+.wbjee-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.wbjee-info-grid div {
+    display: flex;
+    flex-direction: column;
+    padding: 17px;
+    background: #ecfdf5;
+    border: 1px solid #d1fae5;
+    border-radius: 10px;
+    gap: 5px;
+}
+
+.wbjee-info-grid strong {
+    color: #047857;
+    font-size: 13px;
+}
+
+.wbjee-info-grid span {
+    color: #102a43;
+    font-weight: 700;
+}
+
+
+/* GRID CARDS */
+
+.wbjee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.wbjee-card {
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 14px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.wbjee-card:hover {
+    transform: translateY(-5px);
+    border-color: #059669;
+    box-shadow: 0 10px 25px rgba(0,0,0,.07);
+}
+
+.wbjee-card > span {
+    color: #059669;
+    font-weight: 800;
+}
+
+.wbjee-card h3 {
+    color: #102a43;
+    margin: 15px 0;
+}
+
+.wbjee-card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+
+/* LIST */
+
+.wbjee-list {
+    padding-left: 22px;
+}
+
+.wbjee-list li {
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+
+/* HIGHLIGHT */
+
+.wbjee-highlight {
+    padding: 22px;
+    background: #ecfdf5;
+    border-left: 4px solid #059669;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.wbjee-highlight h4 {
+    color: #047857;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+
+/* WARNING */
+
+.wbjee-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 18px;
+    border-radius: 9px;
+    color: #9a3412;
+    margin-top: 20px;
+}
+
+
+/* TABLE */
+
+.wbjee-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.wbjee-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.wbjee-table th {
+    background: #064e3b;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.wbjee-table td {
+    padding: 14px 15px;
+    color: #475569;
+    border-bottom: 1px solid #d1fae5;
+}
+
+.wbjee-table tbody tr:hover {
+    background: #ecfdf5;
+}
+
+
+/* PAPER TIMING */
+
+.wbjee-paper-timing {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.wbjee-paper-timing div {
+    padding: 20px;
+    background: #ecfdf5;
+    border-radius: 11px;
+}
+
+.wbjee-paper-timing span {
+    color: #059669;
+    font-weight: 800;
+}
+
+.wbjee-paper-timing h3 {
+    margin: 8px 0;
+}
+
+.wbjee-paper-timing p {
+    margin: 0;
+}
+
+
+/* MARKING */
+
+.wbjee-mark-card {
+    padding: 25px;
+    text-align: center;
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 13px;
+}
+
+.wbjee-mark-card span {
+    color: #059669;
+    font-weight: 800;
+}
+
+.wbjee-mark-card h3 {
+    font-size: 27px;
+    color: #102a43;
+    margin: 12px 0;
+}
+
+.wbjee-mark-card p {
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* SYLLABUS */
+
+.wbjee-syllabus-card {
+    padding: 25px;
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 14px;
+}
+
+.wbjee-syllabus-card h3 {
+    color: #047857;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.wbjee-syllabus-card ul {
+    padding-left: 20px;
+}
+
+.wbjee-syllabus-card li {
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+
+/* NOTE */
+
+.wbjee-note {
+    background: #ecfdf5;
+    border-left: 4px solid #059669;
+    padding: 17px;
+    border-radius: 8px;
+    color: #065f46;
+    margin-top: 20px;
+}
+
+
+/* STEPS */
+
+.wbjee-step {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #d1fae5;
+}
+
+.wbjee-step:last-child {
+    border-bottom: none;
+}
+
+.wbjee-step span {
+    min-width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #d1fae5;
+    color: #047857;
+    font-weight: 800;
+    border-radius: 50%;
+}
+
+.wbjee-step p {
+    margin: 0;
+    font-weight: 600;
+}
+
+
+/* OFFICIAL BUTTON */
+
+.wbjee-official-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 20px;
+    background: #064e3b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.wbjee-official-btn:hover {
+    background: #059669;
+    color: white;
+}
+
+.wbjee-text-link {
+    color: #047857;
+    font-weight: 700;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.wbjee-paper-box {
+    background: linear-gradient(135deg, #ecfdf5, #eff6ff);
+    border: 1px solid #a7f3d0;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.wbjee-paper-label {
+    color: #047857;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.wbjee-paper-box h3 {
+    color: #102a43;
+    font-size: 25px;
+    margin: 15px 0 8px;
+}
+
+.wbjee-paper-box p {
+    color: #64748b;
+}
+
+.wbjee-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.wbjee-years span {
+    padding: 9px 17px;
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 8px;
+    color: #047857;
+    font-weight: 800;
+}
+
+.wbjee-paper-btn {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    background: #047857;
+    color: white;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.wbjee-paper-btn:hover {
+    background: #064e3b;
+    color: white;
+}
+
+.wbjee-small-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+/* OFFICIAL LINKS */
+
+.wbjee-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.wbjee-links-grid a {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 11px;
+    color: #102a43;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.wbjee-links-grid a:hover {
+    background: #ecfdf5;
+    border-color: #059669;
+}
+
+.wbjee-links-grid strong {
+    color: #047857;
+}
+
+
+/* LATERAL ENTRY NOTICE */
+
+.wbjee-lateral-note {
+    background: #102a43;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 45px 0;
+    color: white;
+}
+
+.wbjee-lateral-note h3 {
+    font-size: 25px;
+}
+
+.wbjee-lateral-note p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+/* DISCLAIMER */
+
+.wbjee-disclaimer {
+    padding: 25px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 13px;
+    margin: 35px 0;
+}
+
+.wbjee-disclaimer h3 {
+    color: #064e3b;
+}
+
+.wbjee-disclaimer p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media(max-width: 768px) {
+
+    .wbjee-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wbjee-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width: 550px) {
+
+    .wbjee-hero {
+        padding: 27px 20px;
+    }
+
+    .wbjee-hero h1 {
+        font-size: 34px;
+    }
+
+    .wbjee-hero h2 {
+        font-size: 18px;
+    }
+
+    .wbjee-hero-buttons {
+        flex-direction: column;
+    }
+
+    .wbjee-btn-primary,
+    .wbjee-btn-outline {
+        text-align: center;
+    }
+
+    .wbjee-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wbjee-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wbjee-paper-timing {
+        grid-template-columns: 1fr;
+    }
+
+    .wbjee-content {
+        padding: 19px;
+    }
+
+    .wbjee-heading h2 {
+        font-size: 25px;
+    }
+
+    .wbjee-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wbjee-links-grid a {
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,538 @@
+/* ==========================================
+   AKTU / UPTAC - ROYAL BLUE THEME
+========================================== */
+
+.aktu-hero {
+    background: linear-gradient(135deg, #eff6ff, #f0f9ff);
+    border: 1px solid #bfdbfe;
+    border-radius: 22px;
+}
+
+.aktu-hero h1 {
+    font-size: 42px;
+    color: #172554;
+    margin: 20px 0 12px;
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.aktu-hero h2 {
+    color: #2563eb;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.aktu-hero p {
+    max-width: 720px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.aktu-badge {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.aktu-main-btn {
+    background: #2563eb !important;
+    color: #ffffff !important;
+    border: none;
+}
+
+.aktu-main-btn:hover {
+    background: #1d4ed8 !important;
+}
+
+.aktu-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.aktu-outline-btn:hover {
+    background: #dbeafe;
+}
+
+.aktu-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.aktu-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #bfdbfe;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(37, 99, 235, 0.04);
+    line-height: 1.8;
+}
+
+.aktu-content-card h3 {
+    color: #172554;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.aktu-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.aktu-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.aktu-info-grid div {
+    background: #eff6ff;
+    padding: 16px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.aktu-info-grid strong {
+    color: #2563eb;
+    font-size: 13px;
+}
+
+.aktu-info-grid span {
+    color: #172554;
+    font-weight: 700;
+}
+
+
+/* LISTS */
+
+.aktu-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.aktu-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* NOTES */
+
+.aktu-note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #1e3a8a;
+    line-height: 1.7;
+}
+
+.aktu-success-note {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #166534;
+    line-height: 1.7;
+}
+
+.aktu-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+
+/* EXAM HIGHLIGHT */
+
+.aktu-exam-highlight {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    border: 1px solid #bfdbfe;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.aktu-exam-highlight span {
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.aktu-exam-highlight h3 {
+    font-size: 32px;
+    color: #172554;
+    margin: 10px 0;
+}
+
+.aktu-exam-highlight p {
+    color: #475569;
+}
+
+
+/* PRIORITY LIST */
+
+.aktu-priority-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.aktu-priority-list div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #eff6ff;
+    padding: 14px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+}
+
+.aktu-priority-list span {
+    min-width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.aktu-priority-list strong {
+    color: #172554;
+}
+
+
+/* DOMICILE BOXES */
+
+.aktu-domicile-box {
+    padding: 22px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 13px;
+    margin-bottom: 18px;
+}
+
+.aktu-domicile-box h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.aktu-domicile-box p {
+    color: #475569;
+}
+
+.aktu-special-box {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.aktu-special-box h3 {
+    color: #15803d;
+}
+
+
+/* SEAT HIGHLIGHT */
+
+.aktu-seat-highlight {
+    padding: 25px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 13px;
+}
+
+.aktu-seat-highlight h3 {
+    font-size: 28px;
+    color: #1d4ed8;
+}
+
+.aktu-seat-highlight p {
+    color: #475569;
+}
+
+
+/* TABLE */
+
+.aktu-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.aktu-table-wrap .leet-table {
+    min-width: 500px;
+}
+
+
+/* BRANCH CARDS */
+
+.aktu-branch-card {
+    background: #ffffff;
+    border: 1px solid #bfdbfe;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.aktu-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.10);
+}
+
+.aktu-branch-card .leet-state {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.aktu-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #172554;
+}
+
+.aktu-branch-card p {
+    color: #64748b;
+}
+
+
+/* ADMISSION STEPS */
+
+.aktu-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #bfdbfe;
+}
+
+.aktu-step:last-child {
+    border-bottom: none;
+}
+
+.aktu-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.aktu-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #172554;
+}
+
+.aktu-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* FEE BOX */
+
+.aktu-fee-box {
+    text-align: center;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.aktu-fee-box span {
+    color: #2563eb;
+    font-weight: 750;
+}
+
+.aktu-fee-box h3 {
+    font-size: 42px;
+    color: #172554;
+    margin: 10px 0;
+}
+
+.aktu-fee-box p {
+    color: #64748b;
+}
+
+
+/* PREVIOUS PAPER CARD */
+
+.aktu-paper-card {
+    border: 1px solid #bfdbfe;
+}
+
+.aktu-paper-card .leet-state {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.aktu-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.aktu-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.aktu-year-list span {
+    padding: 10px 16px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.aktu-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.aktu-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.aktu-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #172554;
+    transition: 0.3s ease;
+}
+
+.aktu-links-grid a:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+.aktu-links-grid strong {
+    color: #2563eb;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.aktu-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 13px;
+}
+
+.aktu-disclaimer h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.aktu-disclaimer p {
+    color: #1e3a8a;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .aktu-hero h1 {
+        font-size: 32px;
+    }
+
+    .aktu-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aktu-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .aktu-hero {
+        padding: 22px;
+    }
+
+    .aktu-hero h1 {
+        font-size: 28px;
+    }
+
+    .aktu-hero h2 {
+        font-size: 17px;
+    }
+
+    .aktu-hero p {
+        font-size: 14px;
+    }
+
+    .aktu-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aktu-content-card {
+        padding: 18px;
+    }
+
+    .aktu-step {
+        gap: 12px;
+    }
+
+    .aktu-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

@@ -1,0 +1,803 @@
+/* =========================================
+   GLOBAL CSS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 75px;
+
+    padding: 0 8%;
+
+    background-color: #0d1117;
+    z-index: 9999;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo h2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* Navbar Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+/* Anchor Links */
+
+.nav-links .anchor {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-links .anchor:hover {
+    color: #60a5fa;
+}
+
+/* Sign In Button */
+
+.nav-links .headbutton {
+    background-color: #4361ee;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.nav-links .headbutton:hover {
+    background-color: #2948c7;
+    color: #ffffff;
+}
+
+/* Hamburger Button */
+
+.menu-toggle {
+    display: none;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 3px;
+
+    background-color: #ffffff;
+    border-radius: 5px;
+
+    transition: 0.3s ease;
+}
+
+/* Hamburger Animation */
+
+.menu-toggle.open span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.open span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+
+    width: 100%;
+    margin-top: 60px;
+    padding-top: 25px;
+}
+
+/* Footer Container */
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    gap: 20px;
+    padding: 15px 20px;
+}
+
+/* Footer Sections */
+
+.helpfullink,
+.getwithtouch,
+.Connect {
+    display: flex;
+    flex-direction: column;
+    min-width: 180px;
+}
+
+/* Footer Headings */
+
+.footer h5 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* Footer Links */
+
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 14px;
+    margin-bottom: 8px;
+
+    transition: 0.3s ease;
+}
+
+/* Footer Hover */
+
+.footer a:hover {
+    color: #60a5fa;
+}
+
+/* Footer Icons */
+
+.footer i {
+    margin-right: 6px;
+}
+
+/* Copyright */
+
+.footer-bottom {
+    text-align: center;
+
+    border-top: 1px solid #444;
+    padding: 10px;
+}
+
+.footer-bottom p {
+    margin: 3px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   HOME PAGE HEADER
+========================================= */
+
+.header {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    margin-top: 75px;
+
+    min-height: 170px;
+    width: 100%;
+
+    padding: 25px 15px;
+
+    background-color: #f8f8fd;
+    color: #000000;
+
+    font-weight: 700;
+}
+
+.header h1 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #555555;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   EXAM CONTAINER
+========================================= */
+
+.exam-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    gap: 25px;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+
+/* =========================================
+   EXAM CARDS
+========================================= */
+
+.inzamam {
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+
+    width: 20rem;
+    min-height: 28rem;
+
+    padding: 15px;
+    text-align: center;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s ease;
+}
+
+.inzamam:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.inzamam img {
+    width: 100%;
+    height: 150px;
+
+    object-fit: contain;
+}
+
+.inzamam h4 {
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+.inzamam p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   EXAM DETAILS BUTTON
+========================================= */
+
+.exam-btn {
+    display: inline-block;
+
+    background-color: #0000ff;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding: 10px 18px;
+    border-radius: 6px;
+
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.exam-btn:hover {
+    background-color: #00008b;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   CONTACT PAGE
+========================================= */
+
+.contact-container {
+    padding: 120px 20px 50px;
+
+    background-color: #f8f8fd;
+    min-height: 650px;
+}
+
+/* Contact Heading */
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-top: 10px;
+}
+
+.contact-heading h1 {
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.contact-heading p {
+    color: #666666;
+    margin-top: 10px;
+}
+
+/* Contact Box */
+
+.contact-box {
+    max-width: 550px;
+    margin: auto;
+
+    background-color: #ffffff;
+
+    padding: 30px;
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Group */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+/* Input and Textarea */
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 11px;
+
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+
+    outline: none;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #0000ff;
+}
+
+/* Contact Button */
+
+.contact-box button {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #0000ff;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.contact-box button:hover {
+    background-color: #333333;
+}
+
+
+/* =========================================
+   LEET PAGE HEADER
+========================================= */
+
+.leet-header {
+    background-color: #eaf2ff;
+
+    text-align: center;
+
+    padding: 70px 20px;
+    margin-top: 75px;
+}
+
+.leet-header h1 {
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.leet-header p {
+    font-size: 17px;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+/* LEET Button */
+
+.leet-btn {
+    display: inline-block;
+
+    background-color: #0000ff;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding: 10px 20px;
+    border-radius: 5px;
+
+    margin-top: 10px;
+
+    transition: 0.3s ease;
+}
+
+.leet-btn:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   LEET SECTIONS
+========================================= */
+
+.leet-section {
+    padding: 40px 7%;
+}
+
+.leet-section h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   ELIGIBILITY CARDS
+========================================= */
+
+.leet-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+.leet-card {
+    width: 280px;
+
+    padding: 20px;
+
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.leet-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   EXAM TABLE
+========================================= */
+
+.leet-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.leet-table th,
+.leet-table td {
+    border: 1px solid #dddddd;
+
+    padding: 12px;
+    text-align: left;
+}
+
+.leet-table th {
+    background-color: #6495ed;
+    color: #ffffff;
+}
+
+.leet-note {
+    color: #666666;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   QUESTION PAPERS
+========================================= */
+
+.paper-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.paper-item {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+
+    border: 1px solid #dddddd;
+    border-radius: 7px;
+}
+
+.paper-item h3 {
+    font-size: 17px;
+    margin: 0;
+}
+
+
+/* =========================================
+   FAQ
+========================================= */
+
+.faq-item {
+    padding: 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.faq-item h4 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .logo h2 {
+        font-size: 25px;
+    }
+
+    /* Show Hamburger */
+
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    /* Hide Navigation Links */
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: #0d1117;
+
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+
+        gap: 0;
+
+        padding: 12px 5% 20px;
+
+        box-sizing: border-box;
+
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Show Links on Click */
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links .anchor {
+        padding: 15px 10px;
+
+        border-bottom: 1px solid #30363d;
+
+        font-size: 16px;
+    }
+
+    .nav-links .headbutton {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    /* Header */
+
+    .header {
+        min-height: 150px;
+        padding: 20px 15px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    /* Exam Cards */
+
+    .exam-container {
+        justify-content: center;
+    }
+
+    /* Contact */
+
+    .contact-heading h1 {
+        font-size: 29px;
+    }
+
+    /* LEET Header */
+
+    .leet-header {
+        padding: 55px 15px;
+    }
+
+    .leet-header h1 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* Footer */
+
+    .footer-container {
+        flex-direction: column;
+        padding-left: 25px;
+    }
+
+    /* Question Papers */
+
+    .paper-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    /* LEET Header */
+
+    .leet-header h1 {
+        font-size: 25px;
+    }
+
+    .leet-header p {
+        font-size: 15px;
+    }
+
+    /* LEET Sections */
+
+    .leet-section {
+        padding: 30px 5%;
+    }
+
+    /* Exam Table */
+
+    .leet-table {
+        font-size: 14px;
+    }
+
+    .leet-table th,
+    .leet-table td {
+        padding: 8px;
+    }
+
+    /* Contact Box */
+
+    .contact-box {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .logo h2 {
+        font-size: 23px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .exam-container {
+        padding: 0 12px;
+    }
+
+    .inzamam {
+        width: 100%;
+    }
+
+    .contact-heading h1 {
+        font-size: 25px;
+    }
+
+}

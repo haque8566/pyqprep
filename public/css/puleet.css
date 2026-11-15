@@ -1,0 +1,406 @@
+/* =========================================
+   PULEET - COLORFUL WHITE & BLUE THEME
+========================================= */
+
+.puleet-theme {
+    --primary: #2563EB;
+    --secondary: #0891B2;
+    --accent: #7C3AED;
+    --light: #EFF6FF;
+    --border: #BFDBFE;
+    --heading: #172554;
+    --text: #475569;
+}
+
+/* HERO SECTION */
+
+.puleet-theme .dtu-hero {
+    background: linear-gradient(
+        120deg,
+        #EFF6FF,
+        #DBEAFE,
+        #CFFAFE
+    );
+    border: 1px solid #93C5FD;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.10);
+}
+
+.puleet-theme .dtu-hero h1 {
+    color: #1E3A8A;
+}
+
+.puleet-theme .dtu-hero h2 {
+    color: #0369A1;
+}
+
+.puleet-theme .dtu-hero p {
+    color: #475569;
+}
+
+/* BADGE */
+
+.puleet-theme .dtu-tag {
+    background: #2563EB;
+    color: #FFFFFF;
+    border-radius: 9px;
+}
+
+/* HERO BUTTONS */
+
+.puleet-theme .dtu-hero-buttons a {
+    background: linear-gradient(135deg, #2563EB, #0891B2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-hero-buttons a:hover {
+    background: linear-gradient(135deg, #1D4ED8, #0E7490);
+    transform: translateY(-3px);
+}
+
+/* STATISTICS */
+
+.puleet-theme .dtu-stats {
+    background: #FFFFFF;
+    border: 1px solid #BFDBFE;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.06);
+}
+
+.puleet-theme .dtu-stats h2 {
+    color: #2563EB;
+}
+
+.puleet-theme .dtu-stats div:nth-child(even) h2 {
+    color: #0891B2;
+}
+
+/* SECTION BACKGROUND */
+
+.puleet-theme .dtu-light {
+    background: #F0F9FF;
+}
+
+/* SECTION HEADINGS */
+
+.puleet-theme .dtu-heading span {
+    color: #7C3AED;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.puleet-theme .dtu-heading h2 {
+    color: #172554;
+}
+
+.puleet-theme .dtu-heading p {
+    color: #64748B;
+}
+
+/* TABLE */
+
+.puleet-theme .dtu-table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.puleet-theme .dtu-table th {
+    background: linear-gradient(135deg, #1D4ED8, #0891B2);
+    color: #FFFFFF;
+}
+
+.puleet-theme .dtu-table td {
+    color: #334155;
+}
+
+.puleet-theme .dtu-table tr:nth-child(even) {
+    background: #EFF6FF;
+}
+
+.puleet-theme .dtu-table tr:hover {
+    background: #DBEAFE;
+}
+
+.puleet-theme .dtu-total-row {
+    background: #CFFAFE !important;
+    color: #155E75;
+    font-weight: 700;
+}
+
+/* INFORMATION CARDS */
+
+.puleet-theme .dtu-info-card {
+    background: #FFFFFF;
+    border: 1px solid #BFDBFE;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-info-card h3 {
+    color: #2563EB;
+}
+
+.puleet-theme .dtu-info-card p {
+    color: #64748B;
+}
+
+.puleet-theme .dtu-info-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563EB;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12);
+}
+
+/* SYLLABUS CARDS */
+
+.puleet-theme .dtu-syllabus-card {
+    background: #FFFFFF;
+    border: 1px solid #BFDBFE;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-syllabus-card:nth-child(even) {
+    border-top: 4px solid #0891B2;
+}
+
+.puleet-theme .dtu-syllabus-card:nth-child(odd) {
+    border-top: 4px solid #7C3AED;
+}
+
+.puleet-theme .dtu-syllabus-card h3 {
+    color: #172554;
+}
+
+.puleet-theme .dtu-syllabus-card p,
+.puleet-theme .dtu-syllabus-card li {
+    color: #64748B;
+}
+
+.puleet-theme .dtu-syllabus-card > span {
+    background: #EDE9FE;
+    color: #7C3AED;
+    border-radius: 9px;
+}
+
+.puleet-theme .dtu-syllabus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.10);
+}
+
+/* NOTICE */
+
+.puleet-theme .dtu-notice {
+    background: #EFF6FF;
+    color: #1E40AF;
+    border-left: 4px solid #2563EB;
+    border-radius: 9px;
+}
+
+.puleet-theme .dtu-common-notice {
+    background: #CFFAFE;
+    color: #155E75;
+    border-left: 4px solid #0891B2;
+    border-radius: 9px;
+}
+
+/* PREVIOUS PAPER CARDS */
+
+.puleet-theme .dtu-paper-card {
+    background: #FFFFFF;
+    border: 1px solid #BFDBFE;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-paper-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563EB;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12);
+}
+
+.puleet-theme .dtu-paper-card h3 {
+    color: #172554;
+}
+
+.puleet-theme .dtu-paper-card p {
+    color: #64748B;
+}
+
+/* YEAR BADGE */
+
+.puleet-theme .dtu-year {
+    background: #EDE9FE;
+    color: #7C3AED;
+    border-radius: 8px;
+}
+
+/* DOWNLOAD BUTTON */
+
+.puleet-theme .dtu-download-btn {
+    background: linear-gradient(135deg, #2563EB, #0891B2);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-download-btn:hover {
+    background: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+/* OFFICIAL DOCUMENT LINKS */
+
+.puleet-theme .dtu-documents a {
+    background: #FFFFFF;
+    color: #2563EB;
+    border: 1px solid #BFDBFE;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-documents a:hover {
+    background: #DBEAFE;
+    border-color: #2563EB;
+    transform: translateX(4px);
+}
+
+/* FOOTER */
+
+.puleet-theme .dtu-footer {
+    background: linear-gradient(
+        120deg,
+        #172554,
+        #1D4ED8,
+        #0891B2
+    );
+    color: #FFFFFF;
+    border-radius: 20px;
+}
+
+.puleet-theme .dtu-footer h2,
+.puleet-theme .dtu-footer p {
+    color: #FFFFFF;
+}
+
+.puleet-theme .dtu-footer a {
+    background: #FFFFFF;
+    color: #1D4ED8;
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+.puleet-theme .dtu-footer a:hover {
+    background: #CFFAFE;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .puleet-theme .dtu-hero {
+        padding: 35px 20px;
+    }
+
+    .puleet-theme .dtu-hero h1 {
+        font-size: 32px;
+    }
+
+    .puleet-theme .dtu-hero h2 {
+        font-size: 20px;
+    }
+
+    .puleet-theme .dtu-hero-buttons {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ===== PULEET PREVIOUS PAPERS ===== */
+
+#previous-papers .dtu-paper-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 540px);
+    justify-content: center;
+    margin-top: 35px;
+}
+
+#previous-papers .dtu-paper-card {
+    background: #ffffff;
+    padding: 32px;
+    border: 1px solid #f5d0a9;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(88, 28, 28, 0.07);
+    transition: 0.3s ease;
+}
+
+#previous-papers .dtu-paper-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(88, 28, 28, 0.12);
+}
+
+#previous-papers .dtu-paper-card h3 {
+    color: #581c1c;
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+#previous-papers .dtu-paper-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+#previous-papers .dtu-year {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.puleet-paper-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 24px;
+}
+
+.puleet-paper-years span {
+    background: #fff7ed;
+    color: #9a3412;
+    padding: 8px 13px;
+    border: 1px solid #fed7aa;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#previous-papers .dtu-download-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #581c1c, #991b1b, #b45309);
+    color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+#previous-papers .dtu-download-btn:hover {
+    background: #7f1d1d;
+    transform: translateY(-2px);
+}
+
+@media(max-width: 600px) {
+    #previous-papers .dtu-paper-card {
+        padding: 22px;
+    }
+}

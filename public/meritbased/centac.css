@@ -1,0 +1,431 @@
+/* ==========================================
+   CENTAC PUDUCHERRY
+   EMERALD GREEN + GOLD THEME
+========================================== */
+
+.centac-hero {
+    background: linear-gradient(135deg, #ecfdf5, #fffbeb);
+    border: 1px solid #a7f3d0;
+    border-radius: 22px;
+}
+
+.centac-hero h1 {
+    color: #064e3b;
+    font-size: 42px;
+    font-weight: 850;
+    margin: 20px 0 12px;
+}
+
+.centac-hero h2 {
+    color: #a16207;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.centac-hero p {
+    color: #64748b;
+    max-width: 720px;
+    line-height: 1.8;
+}
+
+.centac-badge {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.centac-main-btn {
+    background: #047857 !important;
+    color: white !important;
+    border: none;
+}
+
+.centac-main-btn:hover {
+    background: #065f46 !important;
+}
+
+.centac-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #047857;
+    border-radius: 9px;
+    color: #047857;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.centac-outline-btn:hover {
+    background: #d1fae5;
+}
+
+.centac-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.centac-content-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #a7f3d0;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(4, 120, 87, .05);
+    line-height: 1.8;
+}
+
+.centac-content-card h3 {
+    color: #064e3b;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.centac-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.centac-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.centac-info-grid div {
+    background: #ecfdf5;
+    padding: 16px;
+    border: 1px solid #a7f3d0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.centac-info-grid strong {
+    color: #047857;
+    font-size: 13px;
+}
+
+.centac-info-grid span {
+    color: #064e3b;
+    font-weight: 700;
+}
+
+
+/* LIST */
+
+.centac-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.centac-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* HIGHLIGHT */
+
+.centac-highlight {
+    background: linear-gradient(135deg, #d1fae5, #fffbeb);
+    border: 1px solid #a7f3d0;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.centac-highlight span {
+    color: #047857;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.centac-highlight h3 {
+    font-size: 27px;
+    color: #064e3b;
+    margin: 10px 0;
+}
+
+.centac-highlight p {
+    color: #475569;
+}
+
+
+/* NOTES */
+
+.centac-note {
+    background: #ecfdf5;
+    border-left: 4px solid #059669;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #065f46;
+    line-height: 1.7;
+}
+
+.centac-warning {
+    background: #fffbeb;
+    border-left: 4px solid #d97706;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #92400e;
+    line-height: 1.7;
+}
+
+.centac-success {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 18px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    color: #166534;
+    line-height: 1.7;
+}
+
+.centac-success h3 {
+    color: #166534;
+}
+
+
+/* STEPS */
+
+.centac-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #d1fae5;
+}
+
+.centac-step:last-child {
+    border-bottom: none;
+}
+
+.centac-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #d1fae5;
+    color: #047857;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.centac-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #064e3b;
+}
+
+.centac-step p {
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* TABLE */
+
+.centac-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.centac-table-wrap .leet-table {
+    min-width: 450px;
+}
+
+
+/* BRANCH CARDS */
+
+.centac-branch-card {
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.centac-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #047857;
+    box-shadow: 0 10px 25px rgba(4, 120, 87, .10);
+}
+
+.centac-branch-card .leet-state {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.centac-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #064e3b;
+}
+
+.centac-branch-card p {
+    color: #64748b;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.centac-paper-card {
+    border: 1px solid #a7f3d0;
+}
+
+.centac-paper-card .leet-state {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.centac-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.centac-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.centac-year-list span {
+    padding: 10px 16px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.centac-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.centac-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.centac-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #a7f3d0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #064e3b;
+    transition: .3s;
+}
+
+.centac-links-grid a:hover {
+    border-color: #047857;
+    background: #ecfdf5;
+}
+
+.centac-links-grid strong {
+    color: #a16207;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.centac-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 13px;
+}
+
+.centac-disclaimer h3 {
+    color: #047857;
+    margin-bottom: 10px;
+}
+
+.centac-disclaimer p {
+    color: #065f46;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .centac-hero h1 {
+        font-size: 32px;
+    }
+
+    .centac-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .centac-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .centac-hero {
+        padding: 22px;
+    }
+
+    .centac-hero h1 {
+        font-size: 28px;
+    }
+
+    .centac-hero h2 {
+        font-size: 17px;
+    }
+
+    .centac-hero p {
+        font-size: 14px;
+    }
+
+    .centac-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .centac-content-card {
+        padding: 18px;
+    }
+
+    .centac-step {
+        gap: 12px;
+    }
+
+    .centac-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

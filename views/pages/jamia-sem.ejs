@@ -1,0 +1,86 @@
+<% layout("../layout/boilerplate") %>
+
+<section class="jamia-page">
+
+    <!-- UNIVERSITY IMAGE -->
+
+    <div class="jamia-banner">
+
+       <img
+    src="https://lastyearpaper.com/wp-content/uploads/2023/01/University-Polytechnic-Jamia-Millia-Islamia.jpg"
+    alt="Jamia Polytechnic"
+>
+
+        <div class="jamia-overlay">
+            <h1>Jamia Polytechnic</h1>
+            <p>Jamia Millia Islamia, New Delhi</p>
+        </div>
+
+    </div>
+
+
+    <!-- QUESTION PAPERS -->
+<div class="jamia-papers">
+
+    <span class="jamia-label">ANNUAL EXAMINATION</span>
+
+    <h2>Jamia Polytechnic Previous Papers</h2>
+
+    <p>
+        Access previous 3 years' annual examination
+        question papers in one place.
+    </p>
+
+    <div class="jamia-paper-info">
+
+        <span>2025</span>
+        <span>2024</span>
+        <span>2023</span>
+
+    </div>
+
+    <a
+        href="https://drive.google.com/drive/folders/1ODRnL9eP-aNFBEWOvGtNu4O-u_JWTDw5?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="jamia-view-btn">
+
+        View All Question Papers ↗
+
+    </a>
+
+    <% if (typeof papers !== 'undefined' && papers.length > 0) { %>
+        <div style="margin-top: 30px; display: flex; flex-direction: column; gap: 14px; width: 100%;">
+            <h4 style="color: #111827; font-size: 19px; font-weight: 800; margin-bottom: 5px; text-align: left; display: flex; align-items: center; gap: 8px;">
+                <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> Available Question Papers (<%= papers.length %>):
+            </h4>
+            <% papers.forEach(paper => { %>
+                <div style="background: #ffffff; border: 1.5px solid #2563eb; border-radius: 14px; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; box-shadow: 0 4px 15px rgba(37, 99, 235, 0.12); text-align: left;">
+                    <div>
+                        <h5 style="margin: 0; font-size: 17px; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px;">
+                            <i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <%= paper.title %>
+                        </h5>
+                        <div style="margin-top: 6px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+                            <% if (paper.year) { %>
+                                <span style="background: #eff6ff; color: #1d4ed8; font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 6px; border: 1px solid #bfdbfe;">
+                                    Year: <%= paper.year %>
+                                </span>
+                            <% } %>
+                            <span style="font-size: 12px; color: #64748b; font-weight: 500;">
+                                Added on <%= new Date(paper.createdAt).toLocaleDateString() %>
+                            </span>
+                        </div>
+                    </div>
+                    <% if (paper.downloadLink) { %>
+                        <a href="<%= paper.downloadLink %>" target="_blank" rel="noopener noreferrer" style="background: #2563eb; color: #ffffff; padding: 10px 22px; border-radius: 9px; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25); transition: background 0.2s ease;">
+                            <i class="fa-solid fa-download"></i> View / Download PDF ↗
+                        </a>
+                    <% } %>
+                </div>
+            <% }) %>
+        </div>
+    <% } %>
+
+</div>
+
+</section>

@@ -1,0 +1,465 @@
+/* ==========================================
+   MAHARASHTRA DSE - NAVY BLUE + ORANGE THEME
+========================================== */
+
+.mh-dse-hero {
+    background: linear-gradient(135deg, #fff7ed, #f8fafc);
+    border: 1px solid #fed7aa;
+    border-radius: 22px;
+}
+
+.mh-dse-hero h1 {
+    font-size: 42px;
+    color: #172554;
+    margin: 20px 0 12px;
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.mh-dse-hero h2 {
+    color: #c2410c;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.mh-dse-hero p {
+    max-width: 720px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.mh-dse-badge {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.mh-dse-main-btn {
+    background: #ea580c !important;
+    color: #ffffff !important;
+    border: none;
+}
+
+.mh-dse-main-btn:hover {
+    background: #c2410c !important;
+}
+
+.mh-dse-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #ea580c;
+    border-radius: 9px;
+    color: #c2410c;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.mh-dse-outline-btn:hover {
+    background: #ffedd5;
+}
+
+.mh-dse-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.mh-dse-content-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #fed7aa;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(234, 88, 12, 0.04);
+    line-height: 1.8;
+}
+
+.mh-dse-content-card h3 {
+    color: #172554;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.mh-dse-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.mh-dse-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.mh-dse-info-grid div {
+    background: #fff7ed;
+    padding: 16px;
+    border: 1px solid #fed7aa;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mh-dse-info-grid strong {
+    color: #c2410c;
+    font-size: 13px;
+}
+
+.mh-dse-info-grid span {
+    color: #172554;
+    font-weight: 700;
+}
+
+
+/* LISTS */
+
+.mh-dse-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.mh-dse-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* NOTES */
+
+.mh-dse-note {
+    background: #fff7ed;
+    border-left: 4px solid #ea580c;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+.mh-dse-warning {
+    background: #fff1f2;
+    border-left: 4px solid #e11d48;
+    padding: 17px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9f1239;
+    line-height: 1.7;
+}
+
+.mh-dse-success {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 20px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    color: #166534;
+    line-height: 1.7;
+}
+
+.mh-dse-success h3 {
+    color: #15803d;
+}
+
+
+/* EXAM HIGHLIGHT */
+
+.mh-dse-exam-highlight {
+    background: linear-gradient(135deg, #fff7ed, #ffedd5);
+    border: 1px solid #fed7aa;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.mh-dse-exam-highlight span {
+    color: #c2410c;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.mh-dse-exam-highlight h3 {
+    font-size: 30px;
+    color: #172554;
+    margin: 10px 0;
+}
+
+.mh-dse-exam-highlight p {
+    color: #475569;
+}
+
+
+/* TABLE */
+
+.mh-dse-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.mh-dse-table-wrap .leet-table {
+    min-width: 500px;
+}
+
+
+/* STEPS */
+
+.mh-dse-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #fed7aa;
+}
+
+.mh-dse-step:last-child {
+    border-bottom: none;
+}
+
+.mh-dse-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffedd5;
+    color: #c2410c;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.mh-dse-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #172554;
+}
+
+.mh-dse-step p {
+    color: #64748b;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* BRANCH CARDS */
+
+.mh-dse-branch-card {
+    background: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.mh-dse-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #ea580c;
+    box-shadow: 0 10px 25px rgba(234, 88, 12, 0.10);
+}
+
+.mh-dse-branch-card .leet-state {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.mh-dse-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #172554;
+}
+
+.mh-dse-branch-card p {
+    color: #64748b;
+}
+
+
+/* FEES */
+
+.mh-dse-fee-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mh-dse-fee-grid div {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 13px;
+    padding: 22px;
+    text-align: center;
+}
+
+.mh-dse-fee-grid span {
+    color: #9a3412;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.mh-dse-fee-grid h3 {
+    color: #c2410c;
+    font-size: 35px;
+    margin: 12px 0 0;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.mh-dse-paper-card {
+    border: 1px solid #fed7aa;
+}
+
+.mh-dse-paper-card .leet-state {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.mh-dse-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.mh-dse-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.mh-dse-year-list span {
+    padding: 10px 16px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #c2410c;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.mh-dse-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.mh-dse-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.mh-dse-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #172554;
+    transition: 0.3s ease;
+}
+
+.mh-dse-links-grid a:hover {
+    border-color: #ea580c;
+    background: #fff7ed;
+}
+
+.mh-dse-links-grid strong {
+    color: #c2410c;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.mh-dse-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 13px;
+}
+
+.mh-dse-disclaimer h3 {
+    color: #c2410c;
+    margin-bottom: 10px;
+}
+
+.mh-dse-disclaimer p {
+    color: #9a3412;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .mh-dse-hero h1 {
+        font-size: 32px;
+    }
+
+    .mh-dse-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mh-dse-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .mh-dse-hero {
+        padding: 22px;
+    }
+
+    .mh-dse-hero h1 {
+        font-size: 28px;
+    }
+
+    .mh-dse-hero h2 {
+        font-size: 17px;
+    }
+
+    .mh-dse-hero p {
+        font-size: 14px;
+    }
+
+    .mh-dse-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mh-dse-content-card {
+        padding: 18px;
+    }
+
+    .mh-dse-step {
+        gap: 12px;
+    }
+
+    .mh-dse-fee-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mh-dse-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

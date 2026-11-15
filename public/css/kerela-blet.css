@@ -1,0 +1,193 @@
+/* KERALA BLET - PURPLE THEME */
+
+.dtu-hero.kerala-hero {
+    background: linear-gradient(135deg, #312E81, #6D28D9, #A855F7);
+    padding: 85px 20px;
+    min-height: 470px;
+    box-sizing: border-box;
+    text-align: center !important;
+    border-bottom: 5px solid #C4B5FD;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.kerala-hero .dtu-tag {
+    background: #EDE9FE;
+    color: #5B21B6;
+}
+
+.kerala-hero h1,
+.kerala-hero h2 {
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.kerala-hero p {
+    color: #F3E8FF;
+    max-width: 750px;
+    width: 100%;
+    margin: 15px auto !important;
+    line-height: 1.8;
+    text-align: center !important;
+}
+
+.kerala-hero .dtu-hero-buttons {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    margin: 25px auto 0 !important;
+    flex-wrap: wrap;
+}
+
+.kerala-hero .dtu-hero-buttons a {
+    background: #C4B5FD;
+    color: #312E81;
+    border-radius: 30px;
+}
+
+.kerala-hero .dtu-hero-buttons a:hover {
+    background: #FFFFFF;
+    color: #6D28D9;
+}
+
+@media(max-width: 600px) {
+    .dtu-hero.kerala-hero {
+        padding: 55px 15px;
+    }
+
+    .kerala-hero h1 {
+        font-size: 32px;
+    }
+}
+
+
+
+/* ===== KERALA BLET HERO ===== */
+
+.dtu-hero.kerala-hero {
+    background: linear-gradient(135deg, #312e81, #6d28d9, #a855f7);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.dtu-hero.kerala-hero .dtu-tag {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+.dtu-hero.kerala-hero h1,
+.dtu-hero.kerala-hero h2,
+.dtu-hero.kerala-hero p {
+    color: #ffffff;
+}
+
+.dtu-hero.kerala-hero p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.dtu-hero.kerala-hero .dtu-hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* ===== KERALA BLET PAPERS ===== */
+
+#previous-papers .dtu-paper-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 540px);
+    justify-content: center;
+    margin-top: 35px;
+}
+
+#previous-papers .dtu-paper-card {
+    background: #ffffff;
+    padding: 32px;
+    border: 1px solid #ddd6fe;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(49, 46, 129, 0.07);
+    transition: 0.3s ease;
+}
+
+#previous-papers .dtu-paper-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(49, 46, 129, 0.12);
+}
+
+#previous-papers .dtu-paper-card h3 {
+    color: #312e81;
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+#previous-papers .dtu-paper-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+#previous-papers .dtu-year {
+    display: inline-block;
+    background: #ede9fe;
+    color: #5b21b6;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.kerala-paper-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 24px;
+}
+
+.kerala-paper-years span {
+    background: #f5f3ff;
+    color: #6d28d9;
+    padding: 8px 13px;
+    border: 1px solid #ddd6fe;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#previous-papers .dtu-download-btn {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, #312e81, #6d28d9, #9333ea);
+    color: #ffffff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+#previous-papers .dtu-download-btn:hover {
+    background: #5b21b6;
+    transform: translateY(-2px);
+}
+
+@media(max-width: 600px) {
+    #previous-papers .dtu-paper-card {
+        padding: 22px;
+    }
+
+    .dtu-hero.kerala-hero .dtu-hero-buttons {
+        flex-direction: column;
+    }
+}

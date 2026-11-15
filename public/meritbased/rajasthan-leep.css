@@ -1,0 +1,500 @@
+/* ==========================================
+   RAJASTHAN LEEP
+   ROYAL PURPLE + ORANGE THEME
+========================================== */
+
+.rleep-hero {
+    background: linear-gradient(135deg, #f5f3ff, #fff7ed);
+    border: 1px solid #ddd6fe;
+    border-radius: 22px;
+}
+
+.rleep-hero h1 {
+    color: #312e81;
+    font-size: 42px;
+    font-weight: 850;
+    margin: 20px 0 12px;
+}
+
+.rleep-hero h2 {
+    color: #c2410c;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.rleep-hero p {
+    color: #64748b;
+    max-width: 720px;
+    line-height: 1.8;
+}
+
+.rleep-badge {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.rleep-main-btn {
+    background: #5b21b6 !important;
+    color: white !important;
+    border: none;
+}
+
+.rleep-main-btn:hover {
+    background: #4c1d95 !important;
+}
+
+.rleep-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #7c3aed;
+    border-radius: 9px;
+    color: #5b21b6;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.rleep-outline-btn:hover {
+    background: #ede9fe;
+}
+
+.rleep-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARDS */
+
+.rleep-content-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #ddd6fe;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(91, 33, 182, .05);
+    line-height: 1.8;
+}
+
+.rleep-content-card h3 {
+    color: #312e81;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.rleep-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.rleep-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.rleep-info-grid div {
+    background: #f5f3ff;
+    padding: 16px;
+    border: 1px solid #ddd6fe;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.rleep-info-grid strong {
+    color: #6d28d9;
+    font-size: 13px;
+}
+
+.rleep-info-grid span {
+    color: #312e81;
+    font-weight: 700;
+}
+
+
+/* LIST */
+
+.rleep-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.rleep-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* HIGHLIGHT */
+
+.rleep-highlight {
+    background: linear-gradient(135deg, #ede9fe, #fff7ed);
+    border: 1px solid #ddd6fe;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.rleep-highlight span {
+    color: #7c3aed;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.rleep-highlight h3 {
+    font-size: 27px;
+    color: #312e81;
+    margin: 10px 0;
+}
+
+.rleep-highlight p {
+    color: #475569;
+}
+
+
+/* NOTES */
+
+.rleep-note {
+    background: #f5f3ff;
+    border-left: 4px solid #7c3aed;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #4c1d95;
+    line-height: 1.7;
+}
+
+.rleep-warning {
+    background: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+.rleep-success {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 18px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    color: #166534;
+    line-height: 1.7;
+}
+
+.rleep-success h3 {
+    color: #166534;
+}
+
+
+/* STEPS */
+
+.rleep-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.rleep-step:last-child {
+    border-bottom: none;
+}
+
+.rleep-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ede9fe;
+    color: #6d28d9;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.rleep-step h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    color: #312e81;
+}
+
+.rleep-step p {
+    color: #64748b;
+    margin: 0;
+}
+
+
+/* PRIORITY */
+
+.rleep-priority {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.rleep-priority div {
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.rleep-priority span {
+    color: #6d28d9;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.rleep-priority p {
+    color: #475569;
+    margin: 5px 0 0;
+}
+
+.rleep-priority .rleep-other-state {
+    background: #fff7ed;
+    border-color: #fed7aa;
+}
+
+.rleep-priority .rleep-other-state span {
+    color: #c2410c;
+}
+
+.rleep-small {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+
+/* TABLE */
+
+.rleep-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.rleep-table-wrap .leet-table {
+    min-width: 450px;
+}
+
+
+/* BRANCH CARDS */
+
+.rleep-branch-card {
+    background: white;
+    border: 1px solid #ddd6fe;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.rleep-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #7c3aed;
+    box-shadow: 0 10px 25px rgba(91, 33, 182, .10);
+}
+
+.rleep-branch-card .leet-state {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.rleep-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #312e81;
+}
+
+.rleep-branch-card p {
+    color: #64748b;
+}
+
+
+/* FEE */
+
+.rleep-fee-box {
+    text-align: center;
+    background: linear-gradient(135deg, #f5f3ff, #fff7ed);
+    border: 1px solid #ddd6fe;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.rleep-fee-box span {
+    color: #7c3aed;
+    font-weight: 750;
+}
+
+.rleep-fee-box h3 {
+    font-size: 38px;
+    color: #312e81;
+    margin: 12px 0;
+}
+
+.rleep-fee-box p {
+    color: #64748b;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.rleep-paper-card {
+    border: 1px solid #ddd6fe;
+}
+
+.rleep-paper-card .leet-state {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.rleep-paper-card .leet-paper-btn {
+    margin-top: auto;
+}
+
+.rleep-year-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.rleep-year-list span {
+    padding: 10px 16px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    color: #6d28d9;
+    border-radius: 9px;
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.rleep-paper-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* OFFICIAL LINKS */
+
+.rleep-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.rleep-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #312e81;
+    transition: .3s;
+}
+
+.rleep-links-grid a:hover {
+    border-color: #7c3aed;
+    background: #f5f3ff;
+}
+
+.rleep-links-grid strong {
+    color: #c2410c;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.rleep-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 13px;
+}
+
+.rleep-disclaimer h3 {
+    color: #5b21b6;
+    margin-bottom: 10px;
+}
+
+.rleep-disclaimer p {
+    color: #4c1d95;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .rleep-hero h1 {
+        font-size: 32px;
+    }
+
+    .rleep-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rleep-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .rleep-hero {
+        padding: 22px;
+    }
+
+    .rleep-hero h1 {
+        font-size: 28px;
+    }
+
+    .rleep-hero h2 {
+        font-size: 17px;
+    }
+
+    .rleep-hero p {
+        font-size: 14px;
+    }
+
+    .rleep-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rleep-content-card {
+        padding: 18px;
+    }
+
+    .rleep-step {
+        gap: 12px;
+    }
+
+    .rleep-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

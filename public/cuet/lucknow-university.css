@@ -1,0 +1,458 @@
+/* ==========================================
+   UNIVERSITY OF LUCKNOW
+   ROYAL PURPLE + GOLD THEME
+========================================== */
+
+.lucknow-hero {
+    background: linear-gradient(135deg, #f5f3ff, #fffbeb);
+    border: 1px solid #ddd6fe;
+    border-radius: 22px;
+}
+
+.lucknow-hero h1 {
+    color: #312e81;
+    font-size: 42px;
+    font-weight: 850;
+    margin: 20px 0 12px;
+}
+
+.lucknow-hero h2 {
+    color: #a16207;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.lucknow-hero p {
+    color: #64748b;
+    max-width: 720px;
+    line-height: 1.8;
+}
+
+.lucknow-badge {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.lucknow-main-btn {
+    background: #4c1d95 !important;
+    color: white !important;
+    border: none;
+}
+
+.lucknow-main-btn:hover {
+    background: #312e81 !important;
+}
+
+.lucknow-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #a16207;
+    border-radius: 9px;
+    color: #92400e;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.lucknow-outline-btn:hover {
+    background: #fffbeb;
+}
+
+.lucknow-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARD */
+
+.lucknow-content-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #ddd6fe;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(49, 46, 129, .05);
+    line-height: 1.8;
+}
+
+.lucknow-content-card h3 {
+    color: #312e81;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.lucknow-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.lucknow-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.lucknow-info-grid div {
+    background: #f5f3ff;
+    padding: 16px;
+    border: 1px solid #ddd6fe;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.lucknow-info-grid strong {
+    color: #6d28d9;
+    font-size: 13px;
+}
+
+.lucknow-info-grid span {
+    color: #312e81;
+    font-weight: 700;
+}
+
+
+/* HIGHLIGHT */
+
+.lucknow-highlight {
+    background: linear-gradient(135deg, #f5f3ff, #fffbeb);
+    border: 1px solid #ddd6fe;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.lucknow-highlight span {
+    color: #a16207;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.lucknow-highlight h3 {
+    font-size: 25px;
+    color: #312e81;
+    margin: 10px 0;
+}
+
+.lucknow-highlight p {
+    color: #475569;
+}
+
+
+/* LIST */
+
+.lucknow-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.lucknow-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* PROCESS GRID */
+
+.lucknow-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.lucknow-process-card {
+    padding: 22px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+}
+
+.lucknow-process-card span {
+    display: inline-flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    background: #4c1d95;
+    color: white;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.lucknow-process-card h3 {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.lucknow-process-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* NOTES */
+
+.lucknow-note {
+    background: #f5f3ff;
+    border-left: 4px solid #7c3aed;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #4c1d95;
+    line-height: 1.7;
+}
+
+.lucknow-warning {
+    background: #fffbeb;
+    border-left: 4px solid #d97706;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #92400e;
+    line-height: 1.7;
+}
+
+
+/* SEAT BOX */
+
+.lucknow-seat-box {
+    padding: 28px;
+    text-align: center;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 14px;
+}
+
+.lucknow-seat-box span {
+    color: #7c3aed;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.lucknow-seat-box h3 {
+    color: #a16207;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+
+/* STEPS */
+
+.lucknow-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.lucknow-step:last-child {
+    border-bottom: none;
+}
+
+.lucknow-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ede9fe;
+    color: #5b21b6;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.lucknow-step h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #312e81;
+}
+
+
+/* NOTICES */
+
+.lucknow-notice-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.lucknow-notice-item:last-of-type {
+    border-bottom: none;
+}
+
+.lucknow-notice-item > span {
+    display: inline-block;
+    background: #fffbeb;
+    color: #92400e;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.lucknow-notice-item h3 {
+    margin-top: 12px;
+}
+
+.lucknow-notice-item p {
+    color: #64748b;
+}
+
+.lucknow-notice-item a {
+    color: #5b21b6;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.lucknow-notice-item a:hover {
+    text-decoration: underline;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.lucknow-paper-placeholder {
+    padding: 25px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 13px;
+}
+
+.lucknow-paper-placeholder > span {
+    color: #a16207;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.lucknow-paper-placeholder h3 {
+    margin: 12px 0;
+}
+
+.lucknow-paper-placeholder p {
+    color: #64748b;
+}
+
+
+/* OFFICIAL LINKS */
+
+.lucknow-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.lucknow-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #312e81;
+    transition: .3s;
+}
+
+.lucknow-links-grid a:hover {
+    border-color: #a16207;
+    background: #fffbeb;
+}
+
+.lucknow-links-grid strong {
+    color: #a16207;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.lucknow-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 13px;
+}
+
+.lucknow-disclaimer h3 {
+    color: #312e81;
+    margin-bottom: 10px;
+}
+
+.lucknow-disclaimer p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .lucknow-hero h1 {
+        font-size: 32px;
+    }
+
+    .lucknow-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lucknow-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lucknow-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .lucknow-hero {
+        padding: 22px;
+    }
+
+    .lucknow-hero h1 {
+        font-size: 28px;
+    }
+
+    .lucknow-hero h2 {
+        font-size: 17px;
+    }
+
+    .lucknow-hero p {
+        font-size: 14px;
+    }
+
+    .lucknow-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lucknow-content-card {
+        padding: 18px;
+    }
+
+    .lucknow-step {
+        gap: 12px;
+    }
+
+    .lucknow-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

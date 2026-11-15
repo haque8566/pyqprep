@@ -1,0 +1,95 @@
+<% layout("../layout/boilerplate") %>
+
+<div class="admin-wrapper">
+    <div class="admin-container">
+
+        <!-- Admin Top Navigation -->
+        <div class="admin-topbar">
+            <div class="admin-topbar-title">
+                <h1><i class="fa-solid fa-inbox"></i> Contact Messages</h1>
+                <p>Read and manage messages received from users via the Contact Us form.</p>
+            </div>
+            <div class="admin-nav-tabs">
+                <a href="/admin" class="admin-nav-btn"><i class="fa-solid fa-chart-pie"></i> Overview</a>
+                <a href="/admin/users" class="admin-nav-btn"><i class="fa-solid fa-users"></i> Users</a>
+                <a href="/admin/messages" class="admin-nav-btn active"><i class="fa-solid fa-envelope"></i> Messages</a>
+                <a href="/admin/papers" class="admin-nav-btn"><i class="fa-solid fa-file-pdf"></i> PYQ Papers</a>
+                <a href="/" class="admin-nav-btn" style="background: #334155;"><i class="fa-solid fa-globe"></i> View Site</a>
+                <a href="/admin/logout" class="admin-nav-btn" style="background: #dc2626;"><i class="fa-solid fa-power-off"></i> Logout</a>
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <div class="admin-card-header">
+                <h2>All Inquiries (<%= messages.length %>)</h2>
+            </div>
+            <div class="admin-card-body p-0">
+                <% if (messages.length === 0) { %>
+                    <p class="text-muted text-center py-5 mb-0">No messages found.</p>
+                <% } else { %>
+                    <div class="admin-table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Status</th>
+                                    <th>Sender Details</th>
+                                    <th>Subject</th>
+                                    <th>Message</th>
+                                    <th>Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <% messages.forEach(msg => { %>
+                                    <tr>
+                                        <td>
+                                            <% if (msg.isRead) { %>
+                                                <span class="admin-badge badge-read"><i class="fa-solid fa-check-double"></i> Read</span>
+                                            <% } else { %>
+                                                <span class="admin-badge badge-unread"><i class="fa-solid fa-bell"></i> New</span>
+                                            <% } %>
+                                        </td>
+                                        <td>
+                                            <strong><%= msg.name %></strong>
+                                            <div>
+                                                <a href="mailto:<%= msg.email %>" class="text-primary small text-decoration-none">
+                                                    <i class="fa-solid fa-envelope"></i> <%= msg.email %>
+                                                </a>
+                                            </div>
+                                        </td>
+                                        <td><strong><%= msg.subject %></strong></td>
+                                        <td style="max-width: 320px;">
+                                            <div class="text-break text-secondary" style="font-size: 13.5px; line-height: 1.5;">
+                                                <%= msg.message %>
+                                            </div>
+                                        </td>
+                                        <td class="text-muted small"><%= new Date(msg.createdAt).toLocaleString() %></td>
+                                        <td>
+                                            <div class="d-flex gap-2">
+                                                <form action="/admin/messages/<%= msg._id %>/toggle-read" method="POST" style="display:inline;">
+                                                    <button type="submit" class="admin-btn-action btn-toggle-read">
+                                                        <% if (msg.isRead) { %>
+                                                            <i class="fa-regular fa-envelope"></i> Unread
+                                                        <% } else { %>
+                                                            <i class="fa-regular fa-envelope-open"></i> Read
+                                                        <% } %>
+                                                    </button>
+                                                </form>
+                                                <form action="/admin/messages/<%= msg._id %>/delete" method="POST" style="display:inline;" onsubmit="return confirm('Delete this message?');">
+                                                    <button type="submit" class="admin-btn-action btn-delete">
+                                                        <i class="fa-solid fa-trash"></i>
+                                                    </button>
+                                                </form>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                <% }) %>
+                            </tbody>
+                        </table>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+
+    </div>
+</div>

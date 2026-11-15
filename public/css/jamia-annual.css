@@ -1,0 +1,216 @@
+/* JAMIA ANNUAL PAGE */
+
+.jamia-page {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+/* UNIVERSITY BANNER */
+
+.jamia-banner {
+    margin-top: 100px;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+.jamia-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.jamia-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.8)
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+    color: white;
+}
+
+.jamia-overlay h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.jamia-overlay p {
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+
+/* PAPERS SECTION */
+
+.jamia-papers {
+    background: white;
+    padding: 35px;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.jamia-label {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.jamia-papers h2 {
+    font-size: 28px;
+    color: #111827;
+    margin: 18px 0 8px;
+}
+
+.jamia-papers > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+
+/* YEAR CARDS */
+
+.jamia-year-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.jamia-year-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.jamia-year-card:hover {
+    background: #eff6ff;
+    border-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.jamia-year-card h3 {
+    color: #1e40af;
+    font-size: 23px;
+    margin: 0 0 5px;
+}
+
+.jamia-year-card p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+}
+
+.jamia-year-card a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.jamia-year-card a:hover {
+    background: #1d4ed8;
+}
+
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+
+    .jamia-page {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    .jamia-banner {
+        height: 240px;
+    }
+
+    .jamia-overlay {
+        padding: 20px;
+    }
+
+    .jamia-overlay h1 {
+        font-size: 26px;
+    }
+
+    .jamia-papers {
+        padding: 20px;
+    }
+
+    .jamia-papers h2 {
+        font-size: 23px;
+    }
+
+    .jamia-year-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .jamia-year-card a {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+
+
+.jamia-paper-info {
+    display: flex;
+    gap: 12px;
+    margin: 22px 0;
+    flex-wrap: wrap;
+}
+
+.jamia-paper-info span {
+    padding: 9px 18px;
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.jamia-view-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.jamia-view-btn:hover {
+    background: #1d4ed8;
+    color: white;
+}

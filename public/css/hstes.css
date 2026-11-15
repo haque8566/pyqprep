@@ -1,0 +1,232 @@
+/* =====================================
+   HSTES LE PAGE
+===================================== */
+
+.hstes-page {
+    width: 100%;
+    min-height: 80vh;
+
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background-color: #ffffff;
+}
+
+.hstes-container {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =====================================
+   HSTES CARD
+===================================== */
+
+.hstes-card {
+    width: 100%;
+    max-width: 437px;
+
+    min-height: 418px;
+
+    padding: 31px;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #ffffff;
+
+    border: 1px solid #93c5fd;
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s ease;
+}
+
+.hstes-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.13);
+}
+
+
+/* =====================================
+   STATE BADGE
+===================================== */
+
+.hstes-state {
+    display: inline-block;
+    align-self: flex-start;
+
+    padding: 11px 16px;
+
+    background-color: #eff6ff;
+    color: #155eef;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   EXAM TITLE
+===================================== */
+
+.hstes-card h1 {
+    font-size: 29px;
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-top: 50px;
+    margin-bottom: 13px;
+}
+
+
+/* =====================================
+   DESCRIPTION
+===================================== */
+
+.hstes-description {
+    font-size: 17px;
+    line-height: 1.6;
+
+    color: #64748b;
+
+    margin: 0;
+}
+
+
+/* =====================================
+   DIVIDER
+===================================== */
+
+.hstes-divider {
+    width: 100%;
+    height: 1px;
+
+    background-color: #e2e8f0;
+
+    margin: 26px 0 21px;
+}
+
+
+/* =====================================
+   EXAM INFORMATION
+===================================== */
+
+.hstes-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.hstes-info span {
+    padding: 12px 14px;
+
+    background-color: #f1f5f9;
+    color: #475569;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =====================================
+   DETAILS BUTTON
+===================================== */
+
+.hstes-btn {
+    display: block;
+    width: 100%;
+
+    margin-top: auto;
+    padding: 17px 12px;
+
+    background-color: #2864ed;
+    color: #ffffff;
+
+    border-radius: 10px;
+
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.hstes-btn:hover {
+    background-color: #1748c7;
+    color: #ffffff;
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .hstes-page {
+        padding: 30px 16px;
+        min-height: 75vh;
+    }
+
+    .hstes-card {
+        max-width: 100%;
+        min-height: 400px;
+
+        padding: 25px;
+    }
+
+    .hstes-card h1 {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+
+    .hstes-description {
+        font-size: 15px;
+    }
+
+    .hstes-info span {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .hstes-btn {
+        padding: 15px 10px;
+        font-size: 15px;
+    }
+
+}
+
+
+
+
+/* HSTES Previous Papers */
+
+.hstes-paper-card {
+    border: 1px solid #93c5fd;
+}
+
+.hstes-paper-card:hover {
+    border-color: #2563eb;
+}
+
+.hstes-paper-card .leet-paper-btn {
+    margin-top: auto;
+}

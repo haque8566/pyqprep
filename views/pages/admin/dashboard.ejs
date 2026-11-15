@@ -1,0 +1,159 @@
+<% layout("../layout/boilerplate") %>
+
+<div class="admin-wrapper">
+    <div class="admin-container">
+
+        <!-- Admin Top Navigation -->
+        <div class="admin-topbar">
+            <div class="admin-topbar-title">
+                <h1><i class="fa-solid fa-gauge-high"></i> Admin Portal</h1>
+                <p>Welcome, <%= currentUser.name %>! Manage your users, messages, and PYQ resources.</p>
+            </div>
+            <div class="admin-nav-tabs">
+                <a href="/admin" class="admin-nav-btn active"><i class="fa-solid fa-chart-pie"></i> Overview</a>
+                <a href="/admin/users" class="admin-nav-btn"><i class="fa-solid fa-users"></i> Users</a>
+                <a href="/admin/messages" class="admin-nav-btn"><i class="fa-solid fa-envelope"></i> Messages <% if (stats.unreadMessages > 0) { %><span class="badge bg-danger ms-1"><%= stats.unreadMessages %></span><% } %></a>
+                <a href="/admin/papers" class="admin-nav-btn"><i class="fa-solid fa-file-pdf"></i> PYQ Papers</a>
+                <a href="/" class="admin-nav-btn" style="background: #334155;"><i class="fa-solid fa-globe"></i> View Site</a>
+                <a href="/admin/logout" class="admin-nav-btn" style="background: #dc2626;"><i class="fa-solid fa-power-off"></i> Logout</a>
+            </div>
+        </div>
+
+        <!-- Metric Stat Cards -->
+        <div class="admin-stats-grid">
+            <div class="admin-stat-card">
+                <div class="admin-stat-info">
+                    <h3>Total Users</h3>
+                    <div class="stat-number"><%= stats.totalUsers %></div>
+                </div>
+                <div class="admin-stat-icon icon-blue">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-info">
+                    <h3>Total Admins</h3>
+                    <div class="stat-number"><%= stats.totalAdmins %></div>
+                </div>
+                <div class="admin-stat-icon icon-purple">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-info">
+                    <h3>Contact Messages</h3>
+                    <div class="stat-number"><%= stats.totalMessages %></div>
+                </div>
+                <div class="admin-stat-icon icon-amber">
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-info">
+                    <h3>PYQ Papers</h3>
+                    <div class="stat-number"><%= stats.totalPapers %></div>
+                </div>
+                <div class="admin-stat-icon icon-green">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Contact Messages -->
+        <div class="admin-card">
+            <div class="admin-card-header">
+                <h2><i class="fa-solid fa-inbox text-primary"></i> Recent Contact Inquiries</h2>
+                <a href="/admin/messages" class="btn btn-sm btn-outline-primary">View All Messages</a>
+            </div>
+            <div class="admin-card-body p-0">
+                <% if (recentMessages.length === 0) { %>
+                    <p class="text-muted text-center py-4 mb-0">No messages received yet.</p>
+                <% } else { %>
+                    <div class="admin-table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Status</th>
+                                    <th>Sender</th>
+                                    <th>Subject</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <% recentMessages.forEach(msg => { %>
+                                    <tr>
+                                        <td>
+                                            <% if (msg.isRead) { %>
+                                                <span class="admin-badge badge-read"><i class="fa-solid fa-check"></i> Read</span>
+                                            <% } else { %>
+                                                <span class="admin-badge badge-unread"><i class="fa-solid fa-circle"></i> New</span>
+                                            <% } %>
+                                        </td>
+                                        <td>
+                                            <strong><%= msg.name %></strong>
+                                            <div class="text-muted small"><%= msg.email %></div>
+                                        </td>
+                                        <td><%= msg.subject %></td>
+                                        <td class="text-muted"><%= new Date(msg.createdAt).toLocaleDateString() %></td>
+                                        <td>
+                                            <a href="/admin/messages" class="admin-btn-action btn-role">View</a>
+                                        </td>
+                                    </tr>
+                                <% }) %>
+                            </tbody>
+                        </table>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+
+        <!-- Recent Users -->
+        <div class="admin-card">
+            <div class="admin-card-header">
+                <h2><i class="fa-solid fa-user-clock text-info"></i> Recently Registered Users</h2>
+                <a href="/admin/users" class="btn btn-sm btn-outline-primary">Manage Users</a>
+            </div>
+            <div class="admin-card-body p-0">
+                <% if (recentUsers.length === 0) { %>
+                    <p class="text-muted text-center py-4 mb-0">No registered users found.</p>
+                <% } else { %>
+                    <div class="admin-table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>User</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Joined On</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <% recentUsers.forEach(u => { %>
+                                    <tr>
+                                        <td>
+                                            <strong><%= u.name %></strong>
+                                        </td>
+                                        <td class="text-muted"><%= u.email %></td>
+                                        <td>
+                                            <% if (u.role === 'admin') { %>
+                                                <span class="admin-badge badge-admin"><i class="fa-solid fa-shield"></i> Admin</span>
+                                            <% } else { %>
+                                                <span class="admin-badge badge-user"><i class="fa-solid fa-user"></i> Student</span>
+                                            <% } %>
+                                        </td>
+                                        <td class="text-muted"><%= new Date(u.createdAt).toLocaleDateString() %></td>
+                                    </tr>
+                                <% }) %>
+                            </tbody>
+                        </table>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+
+    </div>
+</div>

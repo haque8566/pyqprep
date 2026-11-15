@@ -1,0 +1,813 @@
+/* GLOBAL */
+
+.leet-hero,
+.leet-section,
+.leet-stats,
+.leet-paper-banner {
+    font-family: 'Inter', sans-serif;
+}
+
+.leet-hero *,
+.leet-section *,
+.leet-stats *,
+.leet-paper-banner * {
+    box-sizing: border-box;
+}
+
+
+/* HERO */
+
+.leet-hero {
+    background: linear-gradient(120deg, #0f172a, #1e40af);
+    color: white;
+    padding: 100px 8%;
+}
+
+.leet-hero-content {
+    max-width: 780px;
+}
+
+.leet-badge {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #ffffff18;
+    border: 1px solid #ffffff40;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.leet-hero h1 {
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: white;
+}
+
+.leet-hero h1 span {
+    color: #93c5fd;
+}
+
+.leet-hero p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.leet-hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.leet-primary-btn,
+.leet-outline-btn {
+    padding: 14px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.leet-primary-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.leet-outline-btn {
+    border: 1px solid #ffffff80;
+    color: white;
+}
+
+
+/* STATS */
+
+.leet-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: -35px 8% 0;
+    padding: 30px;
+    position: relative;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px #00000010;
+}
+
+.leet-stat-box {
+    text-align: center;
+    border-right: 1px solid #e5e7eb;
+}
+
+.leet-stat-box:last-child {
+    border: none;
+}
+
+.leet-stat-box h2 {
+    color: #2563eb;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.leet-stat-box p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* SECTIONS */
+
+.leet-section {
+    padding: 85px 8%;
+}
+
+.leet-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.leet-heading span,
+.leet-paper-banner span {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.leet-heading h2 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #172033;
+    margin: 15px 0;
+}
+
+.leet-heading p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* GRID */
+
+.leet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* CARDS */
+
+.leet-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+    transition: 0.3s ease;
+}
+
+.leet-card:hover {
+    transform: translateY(-6px);
+    border-color: #93c5fd;
+    box-shadow: 0 12px 30px #00000012;
+}
+
+.leet-state {
+    display: inline-block;
+    align-self: flex-start;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.leet-card h3 {
+    color: #172033;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.leet-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.leet-card-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 17px 0;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* PREVIOUS PAPERS BUTTON */
+
+.leet-paper-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+    background: #2563eb;
+    color: white !important;
+    text-decoration: none !important;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.leet-paper-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+
+/* SECTION BACKGROUNDS */
+
+.leet-university {
+    background: #eff6ff;
+}
+
+.leet-cuet {
+    background: #f8fafc;
+}
+
+.leet-merit {
+    background: white;
+}
+
+
+/* PAPER BANNER */
+
+.leet-paper-banner {
+    margin: 70px 8%;
+    padding: 55px;
+    background: #172554;
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.leet-paper-banner h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 15px 0;
+    color: white;
+}
+
+.leet-paper-banner p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.leet-paper-banner a {
+    display: inline-block;
+    padding: 16px 25px;
+    background: #3b82f6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+
+    .leet-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .leet-hero {
+        padding: 70px 7%;
+    }
+
+    .leet-hero h1 {
+        font-size: 35px;
+    }
+
+    .leet-hero-buttons {
+        flex-direction: column;
+    }
+
+    .leet-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .leet-stat-box {
+        border: none;
+    }
+
+    .leet-section {
+        padding: 65px 7%;
+    }
+
+    .leet-heading h2 {
+        font-size: 27px;
+    }
+
+    .leet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .leet-paper-banner {
+        margin: 40px 7%;
+        padding: 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .leet-paper-banner h2 {
+        font-size: 23px;
+    }
+
+}
+
+
+
+/* =====================================
+   LEET HERO SECTION
+===================================== */
+
+.leet-hero {
+    margin-top: 75px;
+    padding: 80px 7%;
+
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.leet-hero-content {
+    max-width: 850px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.leet-badge {
+    background: rgba(255,255,255,0.15);
+    padding: 9px 18px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.leet-hero h1 {
+    font-size: 45px;
+    font-weight: 800;
+    margin: 25px 0 15px;
+}
+
+.leet-hero h1 span {
+    color: #60a5fa;
+}
+
+.leet-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #dbeafe;
+}
+
+.leet-hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.leet-primary-btn,
+.leet-outline-btn {
+    padding: 13px 23px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.leet-primary-btn {
+    background: #ffffff;
+    color: #1e40af;
+}
+
+.leet-outline-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.leet-primary-btn:hover {
+    background: #60a5fa;
+    color: white;
+}
+
+.leet-outline-btn:hover {
+    background: white;
+    color: #1e40af;
+}
+
+
+/* =====================================
+   STATISTICS SECTION
+===================================== */
+
+.leet-stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+    padding: 35px 6%;
+
+    background: white;
+}
+
+.leet-stat-box {
+    flex: 1 1 180px;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.leet-stat-box h2 {
+    font-size: 28px;
+    color: #1e40af;
+    font-weight: 800;
+}
+
+.leet-stat-box p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+
+/* =====================================
+   COMMON SECTIONS
+===================================== */
+
+.leet-section {
+    padding: 65px 7%;
+}
+
+.leet-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.leet-heading span {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.leet-heading h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 12px 0;
+    color: #0f172a;
+}
+
+.leet-heading p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   FLEXBOX GRID
+===================================== */
+
+.leet-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+
+    gap: 25px;
+}
+
+
+/* =====================================
+   EXAM CARDS
+===================================== */
+
+.leet-card {
+    flex: 1 1 280px;
+    max-width: 350px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px;
+
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+
+    transition: 0.3s ease;
+}
+
+.leet-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.leet-state {
+    display: inline-block;
+    align-self: flex-start;
+
+    background: #eff6ff;
+    color: #1d4ed8;
+
+    padding: 7px 12px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.leet-card h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 18px 0 10px;
+    color: #0f172a;
+}
+
+.leet-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+.leet-card-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+.leet-card-info span {
+    background: #f1f5f9;
+    color: #475569;
+
+    padding: 7px 10px;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.leet-paper-btn {
+    display: block;
+    width: 100%;
+
+    text-align: center;
+
+    background: #2563eb;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 12px;
+    border-radius: 8px;
+
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.leet-paper-btn:hover {
+    background: #1e40af;
+    color: white;
+}
+
+
+/* =====================================
+   DIFFERENT SECTION BACKGROUNDS
+===================================== */
+
+.leet-university {
+    background: #f8fafc;
+}
+
+.leet-cuet {
+    background: #ffffff;
+}
+
+.leet-merit {
+    background: #f8fafc;
+}
+
+
+/* =====================================
+   PREVIOUS PAPERS BANNER
+===================================== */
+
+.leet-paper-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    margin: 50px 7%;
+    padding: 40px;
+
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+
+    border-radius: 15px;
+}
+
+.leet-paper-banner span {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.leet-paper-banner h2 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.leet-paper-banner p {
+    color: #dbeafe;
+    line-height: 1.6;
+}
+
+.leet-paper-banner a {
+    background: white;
+    color: #1e40af;
+
+    padding: 13px 20px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 992px) {
+
+    .leet-grid {
+        justify-content: center;
+    }
+
+    .leet-card {
+        flex: 1 1 calc(50% - 25px);
+        max-width: 450px;
+    }
+
+    .leet-hero h1 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .leet-hero {
+        padding: 55px 20px;
+    }
+
+    .leet-hero h1 {
+        font-size: 28px;
+    }
+
+    .leet-hero p {
+        font-size: 14px;
+    }
+
+    .leet-hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .leet-hero-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Statistics */
+
+    .leet-stats {
+        padding: 20px 12px;
+        gap: 10px;
+    }
+
+    .leet-stat-box {
+        flex: 1 1 calc(50% - 10px);
+        padding: 15px 5px;
+    }
+
+    .leet-stat-box h2 {
+        font-size: 23px;
+    }
+
+    /* Sections */
+
+    .leet-section {
+        padding: 40px 18px;
+    }
+
+    .leet-heading h2 {
+        font-size: 25px;
+    }
+
+    .leet-heading p {
+        font-size: 14px;
+    }
+
+    /* Cards: One card per row */
+
+    .leet-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .leet-card {
+        width: 100%;
+        max-width: 100%;
+        flex: none;
+    }
+
+    /* Previous Papers */
+
+    .leet-paper-banner {
+        flex-direction: column;
+        align-items: flex-start;
+
+        margin: 30px 18px;
+        padding: 25px;
+    }
+
+    .leet-paper-banner h2 {
+        font-size: 22px;
+    }
+
+    .leet-paper-banner a {
+        width: 100%;
+        text-align: center;
+    }
+
+}

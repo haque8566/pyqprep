@@ -1,0 +1,583 @@
+<% layout("../layout/boilerplate") %>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="leet-hero">
+    <div class="leet-hero-content">
+
+        <span class="leet-badge">
+            INDIA B.TECH LATERAL ENTRY PORTAL
+        </span>
+
+        <h1>
+            Find Your <span>LEET Examination</span>
+            Across India
+        </h1>
+
+        <p>
+            Explore State-Level Entrance Exams, University-Level
+            Examinations, CUET Admissions and Merit-Based
+            B.Tech Lateral Entry.
+        </p>
+
+        <div class="leet-hero-buttons">
+            <a href="#state-exams" class="leet-primary-btn">
+                Explore Exams
+            </a>
+
+            <a href="#previous-papers" class="leet-outline-btn">
+                Previous Year Papers
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= STATISTICS ================= -->
+
+<section class="leet-stats">
+
+    <div class="leet-stat-box">
+        <h2>28</h2>
+        <p>States</p>
+    </div>
+
+    <div class="leet-stat-box">
+        <h2>8</h2>
+        <p>Union Territories</p>
+    </div>
+
+    <div class="leet-stat-box">
+        <h2>04</h2>
+        <p>Admission Categories</p>
+    </div>
+
+    <div class="leet-stat-box">
+        <h2>Previous Papers</h2>
+        <p>Question Bank</p>
+    </div>
+
+</section>
+
+
+<!-- ================= STATE LEVEL EXAMS ================= -->
+
+<section class="leet-section" id="state-exams">
+
+    <div class="leet-heading">
+
+        <span>STATE LEVEL ENTRANCE</span>
+
+        <h2>State-Level LEET Examinations</h2>
+
+        <p>
+            Explore state-level entrance examinations
+            for B.Tech lateral entry admission.
+        </p>
+
+    </div>
+
+
+    <div class="leet-grid">
+
+        <% const stateExams = [
+
+            {
+                state: "Andhra Pradesh",
+                name: "AP ECET",
+                full: "Andhra Pradesh Engineering Common Entrance Test",
+                url: "/leet/ap-ecet"
+            },
+
+            {
+                state: "Assam",
+                name: "Assam JLEE",
+                full: "Joint Lateral Entry Examination",
+                url: "/leet/assam-jlee"
+            },
+
+            {
+                state: "Bihar",
+                name: "BCECE LE",
+                full: "Bihar Combined Entrance Competitive Examination",
+                url: "/leet/bcece-le"
+            },
+
+            {
+                state: "Gujarat",
+                name: "DDCET",
+                full: "Diploma to Degree Common Entrance Test",
+                url: "/leet/ddcet"
+            },
+
+            {
+                state: "Jharkhand",
+                name: "JCECE LE",
+                full: "Jharkhand Engineering Lateral Entry",
+                url: "/leet/jcece-le"
+            },
+
+            {
+                state: "Karnataka",
+                name: "Karnataka DCET",
+                full: "Diploma Common Entrance Test",
+                url: "/leet/karnataka-dcet"
+            },
+
+            {
+                state: "Kerala",
+                name: "Kerala BLET",
+                full: "B.Tech Lateral Entry Examination",
+                url: "/leet/kerala-blet"
+            },
+
+            {
+                state: "Odisha",
+                name: "OJEE LE",
+                full: "Odisha Joint Entrance Examination",
+                url: "/leet/ojee-le"
+            },
+
+            {
+                state: "Telangana",
+                name: "TG ECET",
+                full: "Telangana Engineering Common Entrance Test",
+                url: "/leet/tg-ecet"
+            },
+
+            {
+                state: "West Bengal",
+                name: "WB JELET",
+                full: "Joint Entrance Examination for Lateral Entry",
+                url: "/leet/wb-jelet"
+            },
+            {
+                state: "Chandigarh",
+                name: "PULEET",
+                full: "Panjab University Lateral Entry Entrance Test",
+                url: "/leet/puleet"
+            },
+             {
+                state: "Gujarat",
+                name: "ACPC D2D",
+                full: "Diploma to Degree Engineering Admission",
+                url: "/leet/acpc-d2d"
+            },
+              {
+                state: "Haryana",
+                name: "HSTES LE",
+                full: "Haryana State Technical Education Society",
+                url: "/leet/hstes"
+            }
+
+        ]; %>
+
+
+        <% stateExams.forEach(exam => { %>
+
+            <div class="leet-card">
+
+                <span class="leet-state">
+                    <%= exam.state %>
+                </span>
+
+                <h3>
+                    <%= exam.name %>
+                </h3>
+
+                <p>
+                    <%= exam.full %>
+                </p>
+
+                <div class="leet-card-info">
+
+                    <span>State Level</span>
+
+                    <span>Previous Papers</span>
+
+                </div>
+
+                <a href="<%= exam.url %>" class="leet-paper-btn">
+                    Check Full Details →
+                </a>
+
+            </div>
+
+        <% }) %>
+
+    </div>
+
+</section>
+
+
+<!-- ================= UNIVERSITY LEVEL ================= -->
+
+<section class="leet-section leet-university" id="university">
+
+    <div class="leet-heading">
+
+        <span>UNIVERSITY LEVEL ENTRANCE</span>
+
+        <h2>University-Level LEET Examinations</h2>
+
+        <p>
+            Explore universities conducting entrance examinations
+            or separate admission processes for lateral entry.
+        </p>
+
+    </div>
+
+
+    <div class="leet-grid">
+
+      <% const universityExams = [
+
+    {
+        state: "Assam",
+        name: "Tezpur University",
+        full: "B.Tech Lateral Entry Admission",
+        url: "/tezpur"
+    },
+
+    {
+        state: "Mizoram",
+        name: "Mizoram University",
+        full: "B.Tech Lateral Entry Admission",
+        url: "/mizoram"
+    },
+
+    {
+        state: "Manipur",
+        name: "MTU",
+        full: "Manipur Technical University - B.Tech Lateral Entry",
+        url: "/mtu"
+    },
+
+    {
+        state: "Haryana",
+        name: "Central University of Haryana",
+        full: "B.Tech Lateral Entry Admission",
+        url: "/cuh"
+    },
+
+    {
+        state: "Punjab",
+        name: "SLIET SET-III",
+        full: "Sant Longowal Institute of Engineering and Technology",
+        url: "/sliet"
+    },
+
+    {
+        state: "Jammu & Kashmir",
+        name: "SMVDU",
+        full: "Shri Mata Vaishno Devi University",
+        url: "/smvdu"
+    },
+
+    {
+        state: "Delhi",
+        name: "DTU & NSUT",
+        full: "Delhi Technological University - B.Tech Lateral Entry CEE",
+        url: "/dtu"
+    },
+
+    {
+        state: "Delhi",
+        name: "IPU CET",
+        full: "GGSIPU B.Tech Lateral Entry - CET Code 128",
+        url: "/ipu-cet"
+    }
+
+]; %>
+
+
+        <% universityExams.forEach(exam => { %>
+
+            <div class="leet-card">
+
+                <span class="leet-state">
+                    <%= exam.state %>
+                </span>
+
+                <h3>
+                    <%= exam.name %>
+                </h3>
+
+                <p>
+                    <%= exam.full %>
+                </p>
+
+                <div class="leet-card-info">
+
+                    <span>University Level</span>
+
+                    <span>Previous Papers</span>
+
+                </div>
+
+                <a href="/leet<%= exam.url %>" class="leet-paper-btn">
+                    Check Full Details →
+                </a>
+
+            </div>
+
+        <% }) %>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CUET BASED ADMISSION ================= -->
+
+<section class="leet-section leet-cuet" id="cuet">
+
+    <div class="leet-heading">
+
+        <span>NATIONAL LEVEL ADMISSION</span>
+
+        <h2>CUET-Based Lateral Entry</h2>
+
+        <p>
+            Explore universities accepting CUET scores
+            for B.Tech lateral entry admission.
+        </p>
+
+    </div>
+
+
+    <div class="leet-grid">
+
+      <% const cuetExams = [
+
+    {
+        state: "Uttar Pradesh",
+        name: "AKTU / UPTAC",
+        full: "B.Tech Second Year Lateral Entry",
+        url: "/aktu"
+    },
+
+    {
+        state: "Uttar Pradesh",
+        name: "MMMUT",
+        full: "Madan Mohan Malaviya University of Technology",
+        url: "/mmmut"
+    },
+
+    {
+        state: "Uttarakhand",
+        name: "HNBGU",
+        full: "Hemvati Nandan Bahuguna Garhwal University",
+        url: "/hnbgu"
+    },
+
+    {
+        state: "Uttar Pradesh",
+        name: "University of Lucknow",
+        full: "B.Tech Second Year Lateral Entry",
+        url: "/lucknow-university"
+    },
+
+    {
+        state: "Uttar Pradesh",
+        name: "DSMNRU",
+        full: "Dr. Shakuntala Misra National Rehabilitation University",
+        url: "/dsmnru"
+    }
+
+]; %>
+
+
+        <% cuetExams.forEach(exam => { %>
+
+            <div class="leet-card">
+
+                <span class="leet-state">
+                    <%= exam.state %>
+                </span>
+
+                <h3>
+                    <%= exam.name %>
+                </h3>
+
+                <p>
+                    <%= exam.full %>
+                </p>
+
+                <div class="leet-card-info">
+
+                    <span>CUET Based</span>
+
+                    <span>Previous Papers</span>
+
+                </div>
+
+                <a href="/leet<%= exam.url %>" class="leet-paper-btn">
+                    Check Full Details →
+                </a>
+
+            </div>
+
+        <% }) %>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MERIT BASED ADMISSION ================= -->
+
+<section class="leet-section leet-merit" id="merit">
+
+    <div class="leet-heading">
+
+        <span>DIRECT ADMISSION</span>
+
+        <h2>Merit-Based Admission</h2>
+
+        <p>
+            Explore B.Tech lateral entry admissions
+            based on Diploma marks and academic merit.
+        </p>
+
+    </div>
+
+
+    <div class="leet-grid">
+
+        <% const meritExams = [
+
+           
+
+            {
+                state: "Maharashtra",
+                name: "Maharashtra DSE",
+                full: "Direct Second Year Engineering Admission",
+                url: "/maharashtra-dse"
+            },
+
+            {
+                state: "Tamil Nadu",
+                name: "TNEA Lateral Entry",
+                full: "Tamil Nadu Engineering Admission",
+                url: "/tnea"
+            },
+
+            {
+                state: "Rajasthan",
+                name: "Rajasthan LEEP",
+                full: "Lateral Entry in Engineering Programme",
+                url: "/rajasthan-leep"
+            },
+
+            {
+                state: "Puducherry",
+                name: "CENTAC",
+                full: "Centralised Admission Committee",
+                url: "/centac"
+            },
+
+            {
+                state: "Uttar Pradesh",
+                name: "UPTAC Lateral Entry",
+                full: "Uttar Pradesh Technical Admission Counselling",
+                url: "/uptac"
+            },
+
+          
+
+        ]; %>
+
+
+        <% meritExams.forEach(exam => { %>
+
+            <div class="leet-card">
+
+                <span class="leet-state">
+                    <%= exam.state %>
+                </span>
+
+                <h3>
+                    <%= exam.name %>
+                </h3>
+
+                <p>
+                    <%= exam.full %>
+                </p>
+
+                <div class="leet-card-info">
+
+                    <span>Merit Based</span>
+
+                    <span>Percentage Based</span>
+
+                </div>
+
+                <a href="/leet<%= exam.url %>" class="leet-paper-btn">
+                    Check Full Details →
+                </a>
+
+            </div>
+
+        <% }) %>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PREVIOUS PAPERS BANNER ================= -->
+
+<section class="leet-paper-banner" id="previous-papers">
+
+    <div>
+
+        <span>PREVIOUS YEAR PAPERS</span>
+
+        <h2>
+            Prepare Better With Previous Year Papers
+        </h2>
+
+        <p>
+            Explore entrance examination question papers,
+            answer keys and study materials.
+        </p>
+
+        <% if (typeof papers !== 'undefined' && papers.length > 0) { %>
+            <div style="margin-top: 30px; display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 700px;">
+                <h4 style="color: #ffffff; font-size: 19px; font-weight: 800; margin-bottom: 5px; text-align: left; display: flex; align-items: center; gap: 8px;">
+                    <i class="fa-solid fa-file-pdf" style="color: #ef4444;"></i> Available Question Papers (<%= papers.length %>):
+                </h4>
+                <% papers.forEach(paper => { %>
+                    <div style="background: #ffffff; border: 1.5px solid #3b82f6; border-radius: 14px; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25); text-align: left;">
+                        <div>
+                            <h5 style="margin: 0; font-size: 17px; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px;">
+                                <i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <%= paper.title %>
+                            </h5>
+                            <div style="margin-top: 6px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+                                <% if (paper.year) { %>
+                                    <span style="background: #eff6ff; color: #1d4ed8; font-weight: 800; font-size: 12px; padding: 4px 10px; border-radius: 6px; border: 1px solid #bfdbfe;">
+                                        Year: <%= paper.year %>
+                                    </span>
+                                <% } %>
+                                <span style="font-size: 12px; color: #64748b; font-weight: 500;">
+                                    Added on <%= new Date(paper.createdAt).toLocaleDateString() %>
+                                </span>
+                            </div>
+                        </div>
+                        <% if (paper.downloadLink) { %>
+                            <a href="<%= paper.downloadLink %>" target="_blank" rel="noopener noreferrer" style="background: #2563eb; color: #ffffff; padding: 10px 22px; border-radius: 9px; font-size: 14px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25); transition: background 0.2s ease;">
+                                <i class="fa-solid fa-download"></i> View / Download PDF ↗
+                            </a>
+                        <% } %>
+                    </div>
+                <% }) %>
+            </div>
+        <% } %>
+
+    </div>
+
+   
+
+</section>

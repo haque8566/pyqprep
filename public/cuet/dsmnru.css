@@ -1,0 +1,472 @@
+/* ==========================================
+   DSMNRU - DR. SHAKUNTALA MISRA UNIVERSITY
+   TEAL GREEN + ROYAL BLUE THEME
+========================================== */
+
+.dsmnru-hero {
+    background: linear-gradient(135deg, #ecfeff, #eff6ff);
+    border: 1px solid #a5f3fc;
+    border-radius: 22px;
+}
+
+.dsmnru-hero h1 {
+    color: #164e63;
+    font-size: 42px;
+    font-weight: 850;
+    margin: 20px 0 12px;
+}
+
+.dsmnru-hero h2 {
+    color: #0e7490;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.dsmnru-hero p {
+    color: #64748b;
+    max-width: 720px;
+    line-height: 1.8;
+}
+
+.dsmnru-badge {
+    background: #cffafe;
+    color: #0e7490;
+}
+
+.dsmnru-main-btn {
+    background: #0e7490 !important;
+    color: white !important;
+    border: none;
+}
+
+.dsmnru-main-btn:hover {
+    background: #164e63 !important;
+}
+
+.dsmnru-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border: 1px solid #0e7490;
+    border-radius: 9px;
+    color: #0e7490;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.dsmnru-outline-btn:hover {
+    background: #cffafe;
+}
+
+.dsmnru-stats {
+    margin-top: 25px;
+}
+
+
+/* CONTENT CARD */
+
+.dsmnru-content-card {
+    background: #fff;
+    padding: 28px;
+    border: 1px solid #a5f3fc;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(14, 116, 144, .05);
+    line-height: 1.8;
+}
+
+.dsmnru-content-card h3 {
+    color: #164e63;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.dsmnru-subheading {
+    margin-top: 28px;
+}
+
+
+/* INFORMATION GRID */
+
+.dsmnru-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.dsmnru-info-grid div {
+    background: #ecfeff;
+    padding: 16px;
+    border: 1px solid #a5f3fc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dsmnru-info-grid strong {
+    color: #0e7490;
+    font-size: 13px;
+}
+
+.dsmnru-info-grid span {
+    color: #164e63;
+    font-weight: 700;
+}
+
+
+/* HIGHLIGHT */
+
+.dsmnru-highlight {
+    background: linear-gradient(135deg, #ecfeff, #eff6ff);
+    border: 1px solid #a5f3fc;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.dsmnru-highlight span {
+    color: #0e7490;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.dsmnru-highlight h3 {
+    font-size: 25px;
+    color: #164e63;
+    margin: 10px 0;
+}
+
+.dsmnru-highlight p {
+    color: #475569;
+}
+
+
+/* LIST */
+
+.dsmnru-list {
+    padding-left: 22px;
+    margin: 15px 0;
+}
+
+.dsmnru-list li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* PROCESS GRID */
+
+.dsmnru-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.dsmnru-process-card {
+    padding: 22px;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    border-radius: 12px;
+}
+
+.dsmnru-process-card span {
+    display: inline-flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    background: #0e7490;
+    color: white;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.dsmnru-process-card h3 {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.dsmnru-process-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.dsmnru-process-card strong {
+    color: #0e7490;
+}
+
+
+/* NOTES */
+
+.dsmnru-note {
+    background: #ecfeff;
+    border-left: 4px solid #0891b2;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #164e63;
+    line-height: 1.7;
+}
+
+.dsmnru-warning {
+    background: #fff7ed;
+    border-left: 4px solid #ea580c;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #9a3412;
+    line-height: 1.7;
+}
+
+
+/* BRANCH CARDS */
+
+.dsmnru-branch-card {
+    background: white;
+    border: 1px solid #a5f3fc;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.dsmnru-branch-card:hover {
+    transform: translateY(-6px);
+    border-color: #0e7490;
+    box-shadow: 0 10px 25px rgba(14, 116, 144, .10);
+}
+
+.dsmnru-branch-card .leet-state {
+    background: #cffafe;
+    color: #0e7490;
+}
+
+.dsmnru-branch-card h3 {
+    min-height: 55px;
+    line-height: 1.4;
+    color: #164e63;
+}
+
+.dsmnru-branch-card p {
+    color: #64748b;
+}
+
+.dsmnru-branch-card strong {
+    color: #0e7490;
+    font-size: 16px;
+}
+
+
+/* TOTAL SEATS */
+
+.dsmnru-total-box {
+    margin-top: 25px;
+    padding: 25px;
+    text-align: center;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    border-radius: 13px;
+}
+
+.dsmnru-total-box span {
+    color: #0e7490;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.dsmnru-total-box h3 {
+    font-size: 38px;
+    color: #0e7490;
+    margin: 10px 0;
+}
+
+
+/* STEPS */
+
+.dsmnru-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1px solid #cffafe;
+}
+
+.dsmnru-step:last-child {
+    border-bottom: none;
+}
+
+.dsmnru-step > span {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #cffafe;
+    color: #0e7490;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.dsmnru-step h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #164e63;
+}
+
+
+/* TABLE */
+
+.dsmnru-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+.dsmnru-table-wrap .leet-table {
+    min-width: 450px;
+}
+
+
+/* PREVIOUS PAPERS */
+
+.dsmnru-paper-placeholder {
+    padding: 25px;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    border-radius: 13px;
+}
+
+.dsmnru-paper-placeholder > span {
+    color: #0e7490;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.dsmnru-paper-placeholder h3 {
+    margin: 12px 0;
+}
+
+.dsmnru-paper-placeholder p {
+    color: #64748b;
+}
+
+
+/* OFFICIAL LINKS */
+
+.dsmnru-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dsmnru-links-grid a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #a5f3fc;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #164e63;
+    transition: .3s;
+}
+
+.dsmnru-links-grid a:hover {
+    border-color: #0e7490;
+    background: #ecfeff;
+}
+
+.dsmnru-links-grid strong {
+    color: #0e7490;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+
+/* DISCLAIMER */
+
+.dsmnru-disclaimer {
+    margin: 35px 0;
+    padding: 25px;
+    background: #ecfeff;
+    border: 1px solid #a5f3fc;
+    border-radius: 13px;
+}
+
+.dsmnru-disclaimer h3 {
+    color: #164e63;
+    margin-bottom: 10px;
+}
+
+.dsmnru-disclaimer p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .dsmnru-hero h1 {
+        font-size: 32px;
+    }
+
+    .dsmnru-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dsmnru-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dsmnru-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .dsmnru-hero {
+        padding: 22px;
+    }
+
+    .dsmnru-hero h1 {
+        font-size: 28px;
+    }
+
+    .dsmnru-hero h2 {
+        font-size: 17px;
+    }
+
+    .dsmnru-hero p {
+        font-size: 14px;
+    }
+
+    .dsmnru-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dsmnru-content-card {
+        padding: 18px;
+    }
+
+    .dsmnru-step {
+        gap: 12px;
+    }
+
+    .dsmnru-links-grid a {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

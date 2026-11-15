@@ -1,0 +1,131 @@
+/* ACPC D2D Card */
+
+.acpc-page {
+    background: #ffffff;
+    min-height: 70vh;
+    padding: 60px 7%;
+}
+
+.acpc-card {
+    width: 100%;
+    max-width: 384px;
+    min-height: 445px;
+
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid #93c5fd;
+    border-radius: 18px;
+
+    background: #ffffff;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s ease;
+}
+
+.acpc-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+}
+
+.acpc-card .leet-state {
+    background: #eff6ff;
+    color: #155eef;
+
+    padding: 11px 16px;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.acpc-card h3 {
+    font-size: 28px;
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-top: 50px;
+    margin-bottom: 14px;
+}
+
+.acpc-card p {
+    font-size: 17px;
+    line-height: 1.6;
+
+    color: #64748b;
+
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.acpc-card .leet-card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.acpc-card .leet-card-info span {
+    background: #f1f5f9;
+    color: #334155;
+
+    padding: 12px;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.acpc-card .leet-paper-btn {
+    margin-top: auto;
+
+    width: 100%;
+    padding: 17px;
+
+    text-align: center;
+
+    background: #2864ed;
+    color: #ffffff;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.acpc-card .leet-paper-btn:hover {
+    background: #1748c7;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .acpc-page {
+        padding: 35px 16px;
+    }
+
+    .acpc-card {
+        max-width: 100%;
+        min-height: 420px;
+        padding: 28px;
+    }
+
+    .acpc-card h3 {
+        font-size: 25px;
+        margin-top: 40px;
+    }
+
+    .acpc-card .leet-card-info span {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+}
