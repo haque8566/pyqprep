@@ -801,3 +801,19 @@ body {
     }
 
 }
+
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 140px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+}

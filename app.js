@@ -98,6 +98,10 @@ app.get("/about", wrapAsync((req, res) => {
     res.render("about.ejs");
 }));
 
+app.get("/India-letral-entry", wrapAsync(async (req, res) => {
+   res.render("leet.ejs");
+}));
+
 // LEET Routes
 app.use("/leet", leetRouter);
 
